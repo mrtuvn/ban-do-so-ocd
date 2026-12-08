@@ -1,0 +1,15 @@
+{
+  "name": "Bản đồ số phường Ô Chợ Dừa",
+  "short_name": "Bản đồ Ô Chợ Dừa",
+  "description": "Bản đồ số các tổ dân phố phường Ô Chợ Dừa, Hà Nội",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1659ad",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

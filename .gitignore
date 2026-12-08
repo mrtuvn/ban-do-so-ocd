@@ -1,0 +1,3 @@
+# CAD sources (large files)
+data/source/*.dxf
+data/source/*.dwg

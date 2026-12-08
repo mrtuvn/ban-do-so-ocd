@@ -1,0 +1,415 @@
+{
+    "_comment": "Nội dung theo số tổ (key = to_dan_pho). Field: ho_dan, nhan_khau, dia_diem_sinh_hoat, bi_thu{ten,dt}, to_truong{ten,dt}, cskv{ten,dt}, gioi_thieu, ghi_chu, sections[{title,body}]. Khoá _phuong = thông tin chung cấp phường; _chung.gioi_thieu = đoạn giới thiệu dùng cho mọi tổ.",
+    "_phuong": {
+        "ubnd": {
+            "ten": "Trụ sở UBND phường Ô Chợ Dừa",
+            "dia_chi": "Số 61 Hoàng Cầu, phường Đống Đa, thành phố Hà Nội",
+            "dien_thoai": [
+                "0889.958.284",
+                "0888.538.284"
+            ],
+            "email": "vanthu_ochodua@hanoi.gov.vn"
+        },
+        "tiep_cong_dan": {
+            "ten": "Ban Tiếp công dân phường Ô Chợ Dừa",
+            "dia_chi": "Số 61 Hoàng Cầu, phường Đống Đa, thành phố Hà Nội",
+            "dien_thoai": [
+                "0889.958.284"
+            ]
+        }
+    },
+    "_chung": {
+        "gioi_thieu": "UBND phường trang bị đầy đủ thiết bị cho các nhà sinh hoạt cộng đồng: Wi-Fi miễn phí, máy vi tính, máy in, màn hình tương tác 85 inch, camera, thiết bị họp trực tuyến và phần mềm phục vụ họp, kết nối trực tuyến với UBND phường. Trên cơ sở đó, phường xây dựng mô hình “Nhà sinh hoạt cộng đồng số – Không gian văn hóa mở, kết nối các thế hệ”, gắn với mô hình “Hội nghị số – Kết nối cộng đồng” và định hướng bố trí “Điểm hỗ trợ công dân số”; phát huy nhà sinh hoạt cộng đồng là nơi sinh hoạt văn hóa, học tập kỹ năng số, tương tác hai chiều giữa chính quyền với Nhân dân."
+    },
+    "1": {
+        "ho_dan": 1311,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Đinh Mạnh Thắng",
+            "dt": "0914.302.040"
+        },
+        "to_truong": {
+            "ten": "Đỗ Trọng Hoan",
+            "dt": "0915.144.521"
+        },
+        "cskv": {
+            "ten": "Dương Văn Huy",
+            "dt": "0934.649.946"
+        }
+    },
+    "2": {
+        "ho_dan": 1276,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Trần Danh Tỵ",
+            "dt": "0913213047"
+        },
+        "to_truong": {
+            "ten": "Phan Văn Hòa",
+            "dt": "0397863759"
+        },
+        "cskv": {
+            "ten": "Nguyễn Tất Thắng",
+            "dt": "0913048822"
+        }
+    },
+    "3": {
+        "ho_dan": 1305,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Nguyễn Danh Thắng",
+            "dt": "0913597090"
+        },
+        "to_truong": {
+            "ten": "Trần Thu Hà",
+            "dt": "0965305715"
+        },
+        "cskv": {
+            "ten": "Đàm Mạnh Dũng",
+            "dt": "0987181983"
+        }
+    },
+    "4": {
+        "ho_dan": 1202,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Lê Bích Thủy",
+            "dt": "0932336068"
+        },
+        "to_truong": {
+            "ten": "Lê Thị Tính",
+            "dt": "0337296173"
+        },
+        "cskv": {
+            "ten": "Phạm Tuấn Phương",
+            "dt": "0965127826"
+        }
+    },
+    "5": {
+        "ho_dan": 1277,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Đỗ Hắc Hải",
+            "dt": "0962300468"
+        },
+        "to_truong": {
+            "ten": "-",
+            "dt": "-"
+        },
+        "cskv": {
+            "ten": "Đỗ Minh Tú",
+            "dt": "0987.732.666"
+        }
+    },
+    "6": {
+        "ho_dan": 926,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Nguyễn Thị Kim Loan",
+            "dt": "0945087878"
+        },
+        "to_truong": {
+            "ten": "Trần Quang Hạnh",
+            "dt": "0912172148"
+        },
+        "cskv": {
+            "ten": "Nguyễn Minh Dũng",
+            "dt": "0942840123"
+        }
+    },
+    "7": {
+        "ho_dan": 937,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Nguyễn Thị Đào",
+            "dt": "0903247589"
+        },
+        "to_truong": {
+            "ten": "Nguyễn Quang Dũng",
+            "dt": "0982076911"
+        },
+        "cskv": {
+            "ten": "Chu Bá Dũng",
+            "dt": "0978333332"
+        }
+    },
+    "8": {
+        "ho_dan": 1276,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Nguyễn Thị Yến Minh",
+            "dt": "0976095099"
+        },
+        "to_truong": {
+            "ten": "Triệu Thanh Hương",
+            "dt": "0936687676"
+        },
+        "cskv": {
+            "ten": "Trần Minh Đức",
+            "dt": "0918210291"
+        }
+    },
+    "9": {
+        "ho_dan": 1023,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Trần Trí Dũng",
+            "dt": "0913366930"
+        },
+        "to_truong": {
+            "ten": "Dương Văn Hoan",
+            "dt": "0904166543"
+        },
+        "cskv": {
+            "ten": "Đào Mạnh Quân",
+            "dt": "0988508908"
+        }
+    },
+    "10": {
+        "ho_dan": 972,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Lê Thị Thu Hương",
+            "dt": "0906598868"
+        },
+        "to_truong": {
+            "ten": "Trần Văn Thời",
+            "dt": "0914558852"
+        },
+        "cskv": {
+            "ten": "Hà Anh Tuấn",
+            "dt": "0828186688"
+        }
+    },
+    "11": {
+        "ho_dan": 1132,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Đặng Thị Thu Hương",
+            "dt": "0857973333"
+        },
+        "to_truong": {
+            "ten": "Phạm Văn Phương",
+            "dt": "0944585396"
+        },
+        "cskv": {
+            "ten": "Dương Việt Tùng",
+            "dt": "0904668842"
+        }
+    },
+    "12": {
+        "ho_dan": 1008,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Nguyễn Thị Minh Hạnh",
+            "dt": "0983423568"
+        },
+        "to_truong": {
+            "ten": "Đỗ Quốc Hội",
+            "dt": "0904145657"
+        },
+        "cskv": {
+            "ten": "Vũ Việt Cường",
+            "dt": "0902293388"
+        }
+    },
+    "13": {
+        "ho_dan": 942,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Nguyễn Thị Hồng",
+            "dt": "0835018668"
+        },
+        "to_truong": {
+            "ten": "Nguyễn Thị Hồng",
+            "dt": "0835018668"
+        },
+        "cskv": {
+            "ten": "Vũ Đức Việt",
+            "dt": "0976896163"
+        }
+    },
+    "14": {
+        "ho_dan": 861,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Hoàng Quốc Hoan",
+            "dt": "0989632939"
+        },
+        "to_truong": {
+            "ten": "Nguyễn Thị Thu Tâm",
+            "dt": "0912181976"
+        },
+        "cskv": {
+            "ten": "Phan Anh Tuấn",
+            "dt": "0923888668"
+        }
+    },
+    "15": {
+        "ho_dan": 895,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Lê Quang Diễm",
+            "dt": "0946135789"
+        },
+        "to_truong": {
+            "ten": "Nguyễn Thị Bích Nga",
+            "dt": "0949410110"
+        },
+        "cskv": {
+            "ten": "Bùi Mạnh Trung",
+            "dt": "0346119779"
+        }
+    },
+    "16": {
+        "ho_dan": 960,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Đào Thị Hoa",
+            "dt": "0912155599"
+        },
+        "to_truong": {
+            "ten": "Trịch Bích Hằng",
+            "dt": "0912482768"
+        },
+        "cskv": {
+            "ten": "Lê Tuấn Anh",
+            "dt": "0904967300"
+        }
+    },
+    "17": {
+        "ho_dan": 978,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Trương Thị Thanh Vân",
+            "dt": "0989496188"
+        },
+        "to_truong": {
+            "ten": "Trần Tiến Mạnh",
+            "dt": "0357825015"
+        },
+        "cskv": {
+            "ten": "Đinh Quang Huy",
+            "dt": "0942689555"
+        }
+    },
+    "18": {
+        "ho_dan": 839,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Trương Thị Xuân Hòa",
+            "dt": "0989135809"
+        },
+        "to_truong": {
+            "ten": "Nguyễn Kim Sinh",
+            "dt": "0904675158"
+        },
+        "cskv": {
+            "ten": "Lê Tuấn Anh",
+            "dt": "0904967300"
+        }
+    },
+    "19": {
+        "ho_dan": 1024,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Trịnh Văn Thủy",
+            "dt": "0904000699"
+        },
+        "to_truong": {
+            "ten": "Nguyễn Văn Thắng",
+            "dt": "0913048912"
+        },
+        "cskv": {
+            "ten": "Vũ Huy Dũng",
+            "dt": "0916584876"
+        }
+    },
+    "20": {
+        "ho_dan": 901,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Nguyễn Đức Cường",
+            "dt": "0916152727"
+        },
+        "to_truong": {
+            "ten": "Vũ Ngọc Quang",
+            "dt": "0903448072"
+        },
+        "cskv": {
+            "ten": "Lê Tiến Dũng",
+            "dt": "0986697077"
+        }
+    },
+    "21": {
+        "ho_dan": 1153,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Lê Mai Sơn",
+            "dt": "0989389499"
+        },
+        "to_truong": {
+            "ten": "Nguyễn Thị Thu",
+            "dt": "0915081957"
+        },
+        "cskv": {
+            "ten": "Nguyễn Ngọc Minh",
+            "dt": "0906192552"
+        }
+    },
+    "22": {
+        "ho_dan": 1032,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Phạm Thị Huệ",
+            "dt": "0986937788"
+        },
+        "to_truong": {
+            "ten": "Phùng Thị Kim Thoa",
+            "dt": "0904139819"
+        },
+        "cskv": {
+            "ten": "Bùi Hà Đức Anh",
+            "dt": "0902026686"
+        }
+    },
+    "23": {
+        "ho_dan": 1130,
+        "nhan_khau": 0,
+        "dia_diem_sinh_hoat": "-",
+        "bi_thu": {
+            "ten": "Nguyễn Thị Tính",
+            "dt": "0943520648"
+        },
+        "to_truong": {
+            "ten": "Vi Thị Hồng Thoa",
+            "dt": "0376212329"
+        },
+        "cskv": {
+            "ten": "Lê Văn Đảm",
+            "dt": "0988848340"
+        }
+    }
+}

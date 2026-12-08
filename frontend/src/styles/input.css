@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@source "../../public/index.html";
+@source "../../public/js";
+
+@theme {
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9eaff;
+  --color-brand-600: #1d6fd6;
+  --color-brand-700: #1659ad;
+  --color-brand-900: #0f2f5c;
+  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Leaflet tweaks that Tailwind utilities cannot reach */
+.tdp-label { background: transparent; border: 0; box-shadow: none; font-weight: 700; color: #0f2f5c;
+  text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; padding: 0; }
+.tdp-label::before { display: none; }
+.leaflet-container { font-family: var(--font-sans); background: #e8eef4; }

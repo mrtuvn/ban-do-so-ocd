@@ -1,0 +1,59 @@
+// Service worker: app shell precache + data network-first + OSM tile cache (bounded).
+const VERSION = "v2";
+const SHELL = `shell-${VERSION}`, DATA = `data-${VERSION}`, TILES = "tiles-v1";
+const MAX_TILES = 800;
+const SHELL_FILES = [
+  "./", "index.html", "app.css", "manifest.webmanifest", "icons/icon.svg",
+  "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
+  "vendor/leaflet/images/marker-icon.png", "vendor/leaflet/images/layers.png",
+  "js/main.js", "js/core/config.js", "js/core/dom.js", "js/services/data-service.js",
+  "js/map/map.js", "js/layers/to-dan-pho.js", "js/layers/to-dan-pho-layer.js",
+  "js/ui/panel.js", "js/ui/search.js",
+];
+const DATA_FILES = ["data/to-dan-pho.geojson", "data/tdp-extra.json", "data/thongtinphuong.json"];
+
+self.addEventListener("install", (e) => {
+  e.waitUntil((async () => {
+    await (await caches.open(SHELL)).addAll(SHELL_FILES);
+    await (await caches.open(DATA)).addAll(DATA_FILES).catch(() => {});
+    self.skipWaiting();
+  })());
+});
+self.addEventListener("activate", (e) => {
+  e.waitUntil((async () => {
+    for (const k of await caches.keys()) if (![SHELL, DATA, TILES].includes(k)) await caches.delete(k);
+    await self.clients.claim();
+  })());
+});
+
+async function trim(cacheName, max) {
+  const c = await caches.open(cacheName), keys = await c.keys();
+  for (let i = 0; i < keys.length - max; i++) await c.delete(keys[i]);
+}
+
+self.addEventListener("fetch", (e) => {
+  const req = e.request; if (req.method !== "GET") return;
+  const url = new URL(req.url);
+  if (url.hostname.endsWith("tile.openstreetmap.org")) {           // tiles: cache-first
+    e.respondWith((async () => {
+      const c = await caches.open(TILES), hit = await c.match(req); if (hit) return hit;
+      try { const res = await fetch(req); if (res.ok) { c.put(req, res.clone()); trim(TILES, MAX_TILES); } return res; }
+      catch { return hit || Response.error(); }
+    })());
+    return;
+  }
+  if (url.origin !== location.origin) return;
+  if (url.pathname.includes("/data/")) {                            // data: network-first, fallback cache
+    e.respondWith((async () => {
+      const c = await caches.open(DATA);
+      try { const res = await fetch(req); if (res.ok) c.put(req, res.clone()); return res; }
+      catch { return (await c.match(req)) || Response.error(); }
+    })());
+    return;
+  }
+  e.respondWith((async () => {                                      // shell: stale-while-revalidate
+    const c = await caches.open(SHELL), hit = await c.match(req, { ignoreSearch: true });
+    const net = fetch(req).then((res) => { if (res.ok) c.put(req, res.clone()); return res; }).catch(() => null);
+    return hit || (await net) || (req.mode === "navigate" ? c.match("index.html") : Response.error());
+  })());
+});

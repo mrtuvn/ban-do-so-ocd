@@ -1,0 +1,19 @@
+{
+  "name": "ban-do-so-ocd-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "sync-data": "node scripts/sync-data.mjs",
+    "vendor": "node scripts/vendor.mjs",
+    "dev:css": "tailwindcss -i src/styles/input.css -o public/app.css --watch",
+    "build:css": "tailwindcss -i src/styles/input.css -o public/app.css --minify",
+    "build": "npm run vendor && npm run sync-data && npm run build:css",
+    "serve": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "leaflet": "^1.9.4",
+    "tailwindcss": "^4.1.0"
+  }
+}

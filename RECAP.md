@@ -1,0 +1,66 @@
+# RECAP – Bản đồ số phường Ô Chợ Dừa (cập nhật 2026-12-08)
+
+Đọc file này đầu tiên khi mở session mới. Ngôn ngữ làm việc với người dùng: tiếng Việt.
+
+## Mục tiêu
+Web PWA bản đồ số 23 tổ dân phố phường Ô Chợ Dừa (Hà Nội): ranh giới tổ, thông tin quản lý (bí thư, tổ trưởng, CSKV, số hộ, diện tích) và các điểm tiện ích (trường học, trạm y tế, công an, nhà sinh hoạt cộng đồng, di tích; sau này cứu hỏa, bãi đỗ xe).
+Triển khai: **Cloudflare Pages** (hosting tĩnh).
+
+## Quyết định đã chốt
+- Giai đoạn 1: **chưa có backend**, chỉ xem, dữ liệu từ file tĩnh. **Chưa làm đăng nhập/phân quyền** (người dùng nói chưa vội; không giả lập bảo mật phía client). Phân quyền admin/leader/staff chốt sau.
+- Frontend: HTML + Tailwind CSS v4 (CLI, build lại khi đổi class, không CDN) + vanilla JS ES modules + Leaflet (vendor cục bộ) + OSM tile, PWA. Không bundler.
+- Dữ liệu: GeoJSON theo lớp + JSON bổ sung, truy cập qua `DataService` (FileAdapter; sau này đổi `ApiAdapter`).
+- Sửa dữ liệu bằng cách sửa file ở `data/`, chưa có UI sửa.
+- Mở rộng thuộc tính: schema-driven (xem `frontend/public/js/layers/to-dan-pho.js`).
+- Plan gốc đã duyệt: `C:\Users\DELL\.claude\plans\x-y-d-ng-t-ng-peaceful-cupcake-of-73c81f3b-3c89-411d-bea3-1bbafd00ecbf.md` (backend đề xuất Node + PostgreSQL/PostGIS, JSONB cho meta – giai đoạn 2).
+
+## Cấu trúc
+```
+data/                  nguồn dữ liệu duy nhất
+  adj-to-dan-pho.geojson   RANH GIỚI CHÍNH THỨC 23 tổ (người dùng đã nắn khớp ảnh nền) – WGS84
+  to-dan-pho.geojson       bản cũ do script tạo (lệch ~100 m đông, ~6 m bắc) – KHÔNG dùng
+  tdp-extra.json           thông tin bổ sung từng tổ (người dùng tự nhập); key = số tổ; _chung, _phuong
+  thongtinphuong.json      thông tin phường
+  poi.geojson              RỖNG (mẫu) – chờ người dùng cập nhật
+  to-chuyen-doi-so.json    161 thành viên Tổ CĐS (sinh từ xlsx) – CHƯA công khai (SĐT cá nhân)
+  DS-thanh-vien-to-chuyen-doi-so-cong-dong.xlsx
+  source/                  DWG/DXF gốc, Excel số hộ, ảnh preview, bản sao lưu geojson cũ
+frontend/              web PWA (xem frontend/README.md)
+  public/              thư mục phát hành (Cloudflare: output = frontend/public)
+  src/styles/input.css Tailwind input; scripts/ vendor, sync-data, serve
+backend/               CHƯA tạo (giai đoạn 2)
+tools/                 script Python xử lý CAD (đa số là script thăm dò dùng 1 lần)
+  build_tdp.py, build_members.py là script chính; còn lại là probe*, match_area*, render*, t15, join, sheets*
+```
+
+## Đã làm được
+1. Phân tích DXF (VN-2000 Hà Nội, CM 105°00', k=0,9999; X=Đông, Y=Bắc). 21/23 tổ khớp diện tích Excel chính xác với polygon layer `CHI GIOIdiep`. Tổ 6 = nối 2 polyline hở (`7B9A60CD`+`7B9A6BC1`). Tổ 15 dựng tạm từ phần trống, người dùng đã tự chỉnh trong `adj-to-dan-pho.geojson`.
+2. Người dùng nắn tọa độ → `adj-to-dan-pho.geojson` (dịch ~+100 m Đông). Frontend dùng bản này (`sync-data` copy thành `public/data/to-dan-pho.geojson`).
+3. Frontend chạy tốt (đã test Chrome desktop + mobile bằng iframe 390 px): bản đồ, 23 tổ có màu + số, chọn tổ → panel chi tiết (số hộ, diện tích, bí thư/tổ trưởng/CSKV có nút gọi, giới thiệu), deep link `#/to/N`, tìm kiếm (số tổ, tên người), nút thông tin phường, bật/tắt lớp, định vị GPS, service worker + manifest + `_headers`.
+4. `frontend/README.md` có hướng dẫn chạy và deploy.
+
+## Cần làm tiếp (theo thứ tự gợi ý)
+1. **Chờ mockup** từ người dùng → chỉnh UI cho khớp.
+2. **POI**: khi `data/poi.geojson` có dữ liệu → tạo `js/layers/poi.js` (+ icon theo loại: trường học, trạm y tế, công an phường, nhà sinh hoạt cộng đồng, di tích), đăng ký trong `main.js`, thêm vào `sync-data.mjs` và `SHELL_FILES`/`DATA_FILES` trong `sw.js`, popup/panel + bộ lọc loại, cluster nếu nhiều điểm. Sau đó điểm cứu hỏa, bãi đỗ xe (người dùng sẽ đưa nguồn sau).
+3. Chưa kiểm tra: PWA offline thật, cache tile, nút GPS, panel thông tin phường (chỉ test chạy, chưa soi kỹ), Lighthouse, deploy thử Cloudflare Pages.
+4. Icon PWA hiện là SVG tạm – cần PNG 192/512 (+ maskable) cho iOS/Android.
+5. Quyết định về dữ liệu công khai: SĐT bí thư/tổ trưởng/CSKV trong `tdp-extra.json` đang hiển thị công khai; `to-chuyen-doi-so.json` chưa đưa lên site (cần hỏi người dùng nếu muốn hiển thị, nên gắn cờ `public` theo trường).
+6. Tile OSM công cộng chỉ hợp lưu lượng nhẹ → cân nhắc nhà cung cấp tile riêng khi tăng truy cập.
+7. Giai đoạn 2 (chưa làm): `backend/`, auth + role admin/leader/staff (phạm vi dữ liệu theo tổ), CRUD, audit.
+
+## Lưu ý dữ liệu / vấn đề đã biết
+- `adj-to-dan-pho.geojson`: `properties.meta` vẫn là dữ liệu cũ (từ Excel `data/source/Bảng số hộ dân...xlsx`), flag `do_chinh_xac_ranh_gioi` của tổ 15 vẫn `provisional-derived` dù người dùng đã chỉnh; `properties.centroid` cũ (lệch) – frontend không dùng. Số hộ/diện tích hiển thị ưu tiên `tdp-extra.ho_dan`, rồi `meta.so_ho`.
+- Excel số hộ: cột H (tổng số hộ cũ) lệch cột K ở tổ 5, 12, 16, 17, 18; đang dùng cột K.
+- `tdp-extra.json`: `nhan_khau = 0` nghĩa là chưa có số liệu (UI ẩn). Tổ 13 và 5 có bí thư = tổ trưởng cùng người; xlsx Tổ CĐS thiếu/trùng vài chức danh (tổ 13 thiếu bí thư và tổ trưởng, tổ 5 thiếu tổ trưởng, 4 tổ có 2 CSKV). Hai SĐT bất thường trong xlsx Tổ CĐS: tổ 5 Đỗ Minh Tú (9 số), tổ 17 Trần Tiến Mạnh (có dấu cách).
+- Diện tích phường 1,83 km² (thongtinphuong) lớn hơn tổng 23 tổ (~1,53 km²) – chênh do hồ/đường ngoài ranh, không phải lỗi.
+- 7 cặp polygon chồng nhẹ (51–204 m²) trong dữ liệu CAD, chưa sửa.
+- Service worker dùng stale-while-revalidate cho JS/CSS: khi sửa code phải tăng `VERSION` trong `frontend/public/sw.js` hoặc Unregister SW trong DevTools, nếu không thấy bản cũ.
+- Máy chỉ đọc được DXF (không đọc DWG). File CAD mới nhất: `data/source/Bản đồ 23 tổ dân phố-8122026.dxf`. DXF này có nhiều bản sao từng tổ ở x > 587.000 (trang in từng tổ) – bỏ qua khi trích.
+
+## Lệnh nhanh
+```
+cd frontend
+npm install ; npm run build ; npm run serve      # http://localhost:8080
+npm run dev:css                                   # build CSS liên tục khi đổi class
+```
+Python (tools/): đã cài ezdxf, pyproj, shapely, openpyxl, matplotlib. Khi in tiếng Việt dùng `sys.stdout.reconfigure(encoding="utf-8")`.

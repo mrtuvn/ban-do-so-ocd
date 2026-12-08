@@ -1,0 +1,1339 @@
+{
+ "_comment": "Thành viên Tổ CĐS cộng đồng (QĐ 1374/QĐ-UBND 03/08/2026). key = số tổ dân phố. Chứa SĐT cá nhân: xem chính sách công khai trước khi publish.",
+ "to": {
+  "1": [
+   {
+    "stt": 1,
+    "ho_ten": "Đinh Mạnh Thắng",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0914302040",
+    "ghi_chu": null
+   },
+   {
+    "stt": 2,
+    "ho_ten": "Dương Văn Huy",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0934649946",
+    "ghi_chu": null
+   },
+   {
+    "stt": 3,
+    "ho_ten": "Lương Tất Thùy",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0913506278",
+    "ghi_chu": null
+   },
+   {
+    "stt": 4,
+    "ho_ten": "Đỗ Trọng Hoan",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0915144521",
+    "ghi_chu": null
+   },
+   {
+    "stt": 5,
+    "ho_ten": "Lê Thành Hưng",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0986047620",
+    "ghi_chu": null
+   },
+   {
+    "stt": 6,
+    "ho_ten": "Hoàng Duy Đức",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0913222639",
+    "ghi_chu": null
+   },
+   {
+    "stt": 7,
+    "ho_ten": "Lê Việt",
+    "chuc_vu": "Đoàn viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0912229007",
+    "ghi_chu": null
+   }
+  ],
+  "2": [
+   {
+    "stt": 8,
+    "ho_ten": "Trần Danh Tỵ",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0913213047",
+    "ghi_chu": null
+   },
+   {
+    "stt": 9,
+    "ho_ten": "Nguyễn Tất Thắng",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0913048822",
+    "ghi_chu": null
+   },
+   {
+    "stt": 10,
+    "ho_ten": "Đinh Quốc Phòng",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0915090152",
+    "ghi_chu": null
+   },
+   {
+    "stt": 11,
+    "ho_ten": "Phan Văn Hòa",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0397863759",
+    "ghi_chu": null
+   },
+   {
+    "stt": 12,
+    "ho_ten": "Chu Ngọc Giao",
+    "chuc_vu": "Tổ đội dân quân",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0967069559",
+    "ghi_chu": null
+   },
+   {
+    "stt": 13,
+    "ho_ten": "Nguyễn Thị Bích Ngọc",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0338799586",
+    "ghi_chu": null
+   },
+   {
+    "stt": 14,
+    "ho_ten": "Nguyễn Đoàn Phương Nhi",
+    "chuc_vu": "Đoàn viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0886021564",
+    "ghi_chu": null
+   }
+  ],
+  "3": [
+   {
+    "stt": 15,
+    "ho_ten": "Nguyễn Danh Thắng",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0913597090",
+    "ghi_chu": null
+   },
+   {
+    "stt": 16,
+    "ho_ten": "Đàm Mạnh Dũng",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0987181983",
+    "ghi_chu": null
+   },
+   {
+    "stt": 17,
+    "ho_ten": "Trần Thu Hà",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0965305715",
+    "ghi_chu": null
+   },
+   {
+    "stt": 18,
+    "ho_ten": "Phạm Việt Dũng",
+    "chuc_vu": "Phó ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0913569888",
+    "ghi_chu": null
+   },
+   {
+    "stt": 19,
+    "ho_ten": "Lại Văn Tuân",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0904051088",
+    "ghi_chu": null
+   },
+   {
+    "stt": 20,
+    "ho_ten": "Nguyễn Minh Tâm",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0333672004",
+    "ghi_chu": null
+   },
+   {
+    "stt": 21,
+    "ho_ten": "Bùi Ánh Vân",
+    "chuc_vu": "Phó Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0947808879",
+    "ghi_chu": null
+   }
+  ],
+  "4": [
+   {
+    "stt": 22,
+    "ho_ten": "Lê Bích Thủy",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0932336068",
+    "ghi_chu": null
+   },
+   {
+    "stt": 23,
+    "ho_ten": "Phạm Tuấn Phương",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0965127826",
+    "ghi_chu": null
+   },
+   {
+    "stt": 24,
+    "ho_ten": "Huỳnh Đức Anh",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0387831992",
+    "ghi_chu": null
+   },
+   {
+    "stt": 25,
+    "ho_ten": "Nguyễn Huyền Kiêu",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0353626262",
+    "ghi_chu": null
+   },
+   {
+    "stt": 26,
+    "ho_ten": "Lê Thị Tính",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0337296173",
+    "ghi_chu": null
+   },
+   {
+    "stt": 27,
+    "ho_ten": "Lê Ngọc Anh",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0393216506",
+    "ghi_chu": null
+   },
+   {
+    "stt": 28,
+    "ho_ten": "Đỗ Minh Nghĩa",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0988277838",
+    "ghi_chu": null
+   }
+  ],
+  "5": [
+   {
+    "stt": 29,
+    "ho_ten": "Đỗ Hắc Hải",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0962300468",
+    "ghi_chu": null
+   },
+   {
+    "stt": 30,
+    "ho_ten": "Đỗ Minh Tú",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "093444323",
+    "ghi_chu": null
+   },
+   {
+    "stt": 31,
+    "ho_ten": "Dương Huy",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0934649946",
+    "ghi_chu": null
+   },
+   {
+    "stt": 32,
+    "ho_ten": "Sái Hoài Nam",
+    "chuc_vu": "Công dân",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0819280904",
+    "ghi_chu": null
+   },
+   {
+    "stt": 33,
+    "ho_ten": "Trần Huyền Anh",
+    "chuc_vu": "Công dân",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0332389989",
+    "ghi_chu": null
+   },
+   {
+    "stt": 34,
+    "ho_ten": "Phùng Mỹ Phương",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0949105588",
+    "ghi_chu": null
+   },
+   {
+    "stt": 35,
+    "ho_ten": "Nguyễn Thu Hiền",
+    "chuc_vu": "Phó Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0334182528",
+    "ghi_chu": null
+   }
+  ],
+  "6": [
+   {
+    "stt": 36,
+    "ho_ten": "Nguyễn Thị Kim Loan",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0945087878",
+    "ghi_chu": null
+   },
+   {
+    "stt": 37,
+    "ho_ten": "Nguyễn Minh Dũng",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0942840123",
+    "ghi_chu": null
+   },
+   {
+    "stt": 38,
+    "ho_ten": "Trần Quang Hạnh",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0912172148",
+    "ghi_chu": null
+   },
+   {
+    "stt": 39,
+    "ho_ten": "Trần Duy Hiền",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0986272465",
+    "ghi_chu": null
+   },
+   {
+    "stt": 40,
+    "ho_ten": "Nguyễn Thị Bình",
+    "chuc_vu": "Chi hội trưởng Chi hội PN",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0983234735",
+    "ghi_chu": null
+   },
+   {
+    "stt": 41,
+    "ho_ten": "Hoàng Thu Phương",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0927910621",
+    "ghi_chu": null
+   },
+   {
+    "stt": 42,
+    "ho_ten": "Vũ Khánh Nam",
+    "chuc_vu": "Phó Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0961102484",
+    "ghi_chu": null
+   }
+  ],
+  "7": [
+   {
+    "stt": 43,
+    "ho_ten": "Nguyễn Thị Đào",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0903247589",
+    "ghi_chu": null
+   },
+   {
+    "stt": 44,
+    "ho_ten": "Chu Bá Dũng",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0978333332",
+    "ghi_chu": null
+   },
+   {
+    "stt": 45,
+    "ho_ten": "Nguyễn Quốc Việt",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0985566889",
+    "ghi_chu": null
+   },
+   {
+    "stt": 46,
+    "ho_ten": "Nguyễn Quang Dũng",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0982076911",
+    "ghi_chu": null
+   },
+   {
+    "stt": 47,
+    "ho_ten": "Phạm Thị Ngọc Hương",
+    "chuc_vu": "Chi hội trưởng Chi hội PN",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0904265285",
+    "ghi_chu": null
+   },
+   {
+    "stt": 48,
+    "ho_ten": "Luyện Tiến Dũng",
+    "chuc_vu": "An ninh cơ sở",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0936145352",
+    "ghi_chu": null
+   },
+   {
+    "stt": 49,
+    "ho_ten": "Nguyễn Thị Thanh Huyền",
+    "chuc_vu": "Phó Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0384851497",
+    "ghi_chu": null
+   }
+  ],
+  "8": [
+   {
+    "stt": 50,
+    "ho_ten": "Nguyễn Thị Yến Minh",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0976095099",
+    "ghi_chu": null
+   },
+   {
+    "stt": 51,
+    "ho_ten": "Trần Minh Đức",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0918210291",
+    "ghi_chu": null
+   },
+   {
+    "stt": 52,
+    "ho_ten": "Nguyễn Thị Mai",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0913542668",
+    "ghi_chu": null
+   },
+   {
+    "stt": 53,
+    "ho_ten": "Triệu Thanh Hương",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0936687676",
+    "ghi_chu": null
+   },
+   {
+    "stt": 54,
+    "ho_ten": "Triệu Thảo Nhi",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0839278668",
+    "ghi_chu": null
+   },
+   {
+    "stt": 55,
+    "ho_ten": "Nguyễn Cẩm Vy",
+    "chuc_vu": "Đoàn viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0829666699",
+    "ghi_chu": null
+   },
+   {
+    "stt": 56,
+    "ho_ten": "Triệu Quý Dương",
+    "chuc_vu": "Lực lượng dân quân",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0325743778",
+    "ghi_chu": null
+   }
+  ],
+  "9": [
+   {
+    "stt": 57,
+    "ho_ten": "Trần Trí Dũng",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0913366930",
+    "ghi_chu": null
+   },
+   {
+    "stt": 58,
+    "ho_ten": "Đào Mạnh Quân",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0988508908",
+    "ghi_chu": null
+   },
+   {
+    "stt": 59,
+    "ho_ten": "Dương Văn Hoan",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0904166543",
+    "ghi_chu": null
+   },
+   {
+    "stt": 60,
+    "ho_ten": "Trần Duy Nam",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0945705176",
+    "ghi_chu": null
+   },
+   {
+    "stt": 61,
+    "ho_ten": "Nguyễn Thị Ánh Nguyệt",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0949058344",
+    "ghi_chu": null
+   },
+   {
+    "stt": 62,
+    "ho_ten": "Nguyễn Thọ Khang",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0828924975",
+    "ghi_chu": null
+   },
+   {
+    "stt": 63,
+    "ho_ten": "Nguyễn Minh Cường",
+    "chuc_vu": "Tổ đội trưởng quân sự",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0385564545",
+    "ghi_chu": null
+   }
+  ],
+  "10": [
+   {
+    "stt": 64,
+    "ho_ten": "Lê Thị Thu Hương",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0906598868",
+    "ghi_chu": null
+   },
+   {
+    "stt": 65,
+    "ho_ten": "Hà Anh Tuấn",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0828186688",
+    "ghi_chu": null
+   },
+   {
+    "stt": 66,
+    "ho_ten": "Nguyễn Trọng Đạt",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0384801317",
+    "ghi_chu": null
+   },
+   {
+    "stt": 67,
+    "ho_ten": "Trần Văn Thời",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0914558852",
+    "ghi_chu": null
+   },
+   {
+    "stt": 68,
+    "ho_ten": "Vũ Kế Quang",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0915716808",
+    "ghi_chu": null
+   },
+   {
+    "stt": 69,
+    "ho_ten": "Nguyễn Hải Yến",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0917317703",
+    "ghi_chu": null
+   },
+   {
+    "stt": 70,
+    "ho_ten": "Lê Minh Phúc",
+    "chuc_vu": "Phó Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0983952374",
+    "ghi_chu": null
+   }
+  ],
+  "11": [
+   {
+    "stt": 71,
+    "ho_ten": "Đặng Thị Thu Hương",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0857973333",
+    "ghi_chu": null
+   },
+   {
+    "stt": 72,
+    "ho_ten": "Dương Việt Tùng",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0904668842",
+    "ghi_chu": null
+   },
+   {
+    "stt": 73,
+    "ho_ten": "Phạm Văn Phương",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0944585396",
+    "ghi_chu": null
+   },
+   {
+    "stt": 74,
+    "ho_ten": "Nguyễn Thị Quỳnh Giang",
+    "chuc_vu": "Phó Bí thư chi bộ",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0936265032",
+    "ghi_chu": null
+   },
+   {
+    "stt": 75,
+    "ho_ten": "Nguyễn Danh Tài",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0347178431",
+    "ghi_chu": null
+   },
+   {
+    "stt": 76,
+    "ho_ten": "Triệu Thị Hằng",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0985205032",
+    "ghi_chu": null
+   },
+   {
+    "stt": 77,
+    "ho_ten": "Vũ Đăng Đồng",
+    "chuc_vu": "Đảng viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0384655382",
+    "ghi_chu": null
+   }
+  ],
+  "12": [
+   {
+    "stt": 78,
+    "ho_ten": "Nguyễn Thị Minh Hạnh",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0983423568",
+    "ghi_chu": null
+   },
+   {
+    "stt": 79,
+    "ho_ten": "Vũ Việt Cường",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0902293388",
+    "ghi_chu": null
+   },
+   {
+    "stt": 80,
+    "ho_ten": "Đỗ Quốc Hội",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0904145657",
+    "ghi_chu": null
+   },
+   {
+    "stt": 81,
+    "ho_ten": "Nguyễn Xuân Minh Quân",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0981758015",
+    "ghi_chu": null
+   },
+   {
+    "stt": 82,
+    "ho_ten": "Tô Bảo Anh",
+    "chuc_vu": "Đoàn viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0868858769",
+    "ghi_chu": null
+   },
+   {
+    "stt": 83,
+    "ho_ten": "Trần Thanh Tùng",
+    "chuc_vu": "Tổ đội dân quân",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0916147370",
+    "ghi_chu": null
+   },
+   {
+    "stt": 84,
+    "ho_ten": "Nguyễn Thị Mai",
+    "chuc_vu": "Chi hội trưởng Chi hội PN",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0972055603",
+    "ghi_chu": null
+   }
+  ],
+  "13": [
+   {
+    "stt": 85,
+    "ho_ten": "Nguyễn Thị Hồng",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0835018668",
+    "ghi_chu": null
+   },
+   {
+    "stt": 86,
+    "ho_ten": "Vũ Đức Việt",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0976896163",
+    "ghi_chu": null
+   },
+   {
+    "stt": 87,
+    "ho_ten": "Nguyễn Văn Lộc",
+    "chuc_vu": "Chi hội trưởng CCB",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0904133294",
+    "ghi_chu": null
+   },
+   {
+    "stt": 88,
+    "ho_ten": "Đỗ Đình Đạt",
+    "chuc_vu": "Đảng viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0981003060",
+    "ghi_chu": null
+   },
+   {
+    "stt": 89,
+    "ho_ten": "Lê Xuân Lai",
+    "chuc_vu": "Đảng viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0914365028",
+    "ghi_chu": null
+   },
+   {
+    "stt": 90,
+    "ho_ten": "Lưu Thị Bích Ngọc",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0946904688",
+    "ghi_chu": null
+   },
+   {
+    "stt": 91,
+    "ho_ten": "Bùi Thị Mai Phương",
+    "chuc_vu": "Đảng viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0903267181",
+    "ghi_chu": null
+   }
+  ],
+  "14": [
+   {
+    "stt": 92,
+    "ho_ten": "Hoàng Quốc Hoan",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0989632939",
+    "ghi_chu": null
+   },
+   {
+    "stt": 93,
+    "ho_ten": "Phan Anh Tuấn",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0923888668",
+    "ghi_chu": null
+   },
+   {
+    "stt": 94,
+    "ho_ten": "Phạm Văn Hà",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0379458550",
+    "ghi_chu": null
+   },
+   {
+    "stt": 95,
+    "ho_ten": "Nguyễn Thị Thu Tâm",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0912181976",
+    "ghi_chu": null
+   },
+   {
+    "stt": 96,
+    "ho_ten": "Phạm Hồng Thái",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0903444683",
+    "ghi_chu": null
+   },
+   {
+    "stt": 97,
+    "ho_ten": "Đào Thị Xuyên",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0913379960",
+    "ghi_chu": null
+   },
+   {
+    "stt": 98,
+    "ho_ten": "Nguyễn Vĩnh Hà Linh",
+    "chuc_vu": "Đoàn viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0976482003",
+    "ghi_chu": null
+   }
+  ],
+  "15": [
+   {
+    "stt": 99,
+    "ho_ten": "Lê Quang Diễm",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0946135789",
+    "ghi_chu": null
+   },
+   {
+    "stt": 100,
+    "ho_ten": "Bùi Mạnh Trung",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0346119779",
+    "ghi_chu": null
+   },
+   {
+    "stt": 101,
+    "ho_ten": "Nguyễn Thị Bích Nga",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0949410110",
+    "ghi_chu": null
+   },
+   {
+    "stt": 102,
+    "ho_ten": "Nguyễn Thị Hồng Hà",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0912598967",
+    "ghi_chu": null
+   },
+   {
+    "stt": 103,
+    "ho_ten": "Nguyễn Toàn Thắng",
+    "chuc_vu": "Tổ trưởng tổ an ninh",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0989099285",
+    "ghi_chu": null
+   },
+   {
+    "stt": 104,
+    "ho_ten": "Nguyễn Trung Tín",
+    "chuc_vu": "Phó bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0913564500",
+    "ghi_chu": null
+   },
+   {
+    "stt": 105,
+    "ho_ten": "Nguyễn Bích Ngọc",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0834390255",
+    "ghi_chu": null
+   }
+  ],
+  "16": [
+   {
+    "stt": 106,
+    "ho_ten": "Đào Thị Hoa",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0912155599",
+    "ghi_chu": null
+   },
+   {
+    "stt": 107,
+    "ho_ten": "Lê Tuấn Anh",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0904967300",
+    "ghi_chu": null
+   },
+   {
+    "stt": 108,
+    "ho_ten": "Đặng Thanh Hường",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0988569886",
+    "ghi_chu": null
+   },
+   {
+    "stt": 109,
+    "ho_ten": "Trịch Bích Hằng",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0912482768",
+    "ghi_chu": null
+   },
+   {
+    "stt": 110,
+    "ho_ten": "Nguyễn Thu Hà",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0369455347",
+    "ghi_chu": null
+   },
+   {
+    "stt": 111,
+    "ho_ten": "Nguyễn Thị Hiền",
+    "chuc_vu": "Thành viên Ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0983223860",
+    "ghi_chu": null
+   },
+   {
+    "stt": 112,
+    "ho_ten": "Nguyễn Thị Thanh Tân",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0988719859",
+    "ghi_chu": null
+   }
+  ],
+  "17": [
+   {
+    "stt": 113,
+    "ho_ten": "Trương Thị Thanh Vân",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0989496188",
+    "ghi_chu": null
+   },
+   {
+    "stt": 114,
+    "ho_ten": "Đinh Quang Huy",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0942689555",
+    "ghi_chu": null
+   },
+   {
+    "stt": 115,
+    "ho_ten": "Mai Trọng Sáng",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0392700684",
+    "ghi_chu": null
+   },
+   {
+    "stt": 116,
+    "ho_ten": "Trần Tiến Mạnh",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "035 7825015",
+    "ghi_chu": null
+   },
+   {
+    "stt": 117,
+    "ho_ten": "Đinh Ngọc Toàn",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0982163664",
+    "ghi_chu": null
+   },
+   {
+    "stt": 118,
+    "ho_ten": "Vũ Thị Thêu",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0983981900",
+    "ghi_chu": null
+   },
+   {
+    "stt": 119,
+    "ho_ten": "Nguyễn Quang Duy",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0947504995",
+    "ghi_chu": null
+   }
+  ],
+  "18": [
+   {
+    "stt": 120,
+    "ho_ten": "Trương Thị Xuân Hòa",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0989135809",
+    "ghi_chu": null
+   },
+   {
+    "stt": 121,
+    "ho_ten": "Lê Tuấn Anh",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0904967300",
+    "ghi_chu": null
+   },
+   {
+    "stt": 122,
+    "ho_ten": "Trần Thị Nga",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0937701666",
+    "ghi_chu": null
+   },
+   {
+    "stt": 123,
+    "ho_ten": "Nguyễn Kim Sinh",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0904675158",
+    "ghi_chu": null
+   },
+   {
+    "stt": 124,
+    "ho_ten": "Tôn Quang Hiệp",
+    "chuc_vu": "Chi hội trưởng CCB",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0912397000",
+    "ghi_chu": null
+   },
+   {
+    "stt": 125,
+    "ho_ten": "Nguyễn Xuân Bách",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0913344677",
+    "ghi_chu": null
+   },
+   {
+    "stt": 126,
+    "ho_ten": "Dương Tuấn Hoàng Long",
+    "chuc_vu": "Đoàn viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0866548126",
+    "ghi_chu": null
+   }
+  ],
+  "19": [
+   {
+    "stt": 127,
+    "ho_ten": "Trịnh Văn Thủy",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0904000699",
+    "ghi_chu": null
+   },
+   {
+    "stt": 128,
+    "ho_ten": "Vũ Huy Dũng",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0916584876",
+    "ghi_chu": null
+   },
+   {
+    "stt": 129,
+    "ho_ten": "Vũ Văn Hà",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0989475589",
+    "ghi_chu": null
+   },
+   {
+    "stt": 130,
+    "ho_ten": "Nguyễn Văn Thắng",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0913048912",
+    "ghi_chu": null
+   },
+   {
+    "stt": 131,
+    "ho_ten": "Nguyễn Thị Hồng Diệp",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0912003089",
+    "ghi_chu": null
+   },
+   {
+    "stt": 132,
+    "ho_ten": "Phan Thị Huyền Trang",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0919880415",
+    "ghi_chu": null
+   },
+   {
+    "stt": 133,
+    "ho_ten": "Trần Gia Khánh",
+    "chuc_vu": "Phó Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0921741004",
+    "ghi_chu": null
+   }
+  ],
+  "20": [
+   {
+    "stt": 134,
+    "ho_ten": "Nguyễn Đức Cường",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0916152727",
+    "ghi_chu": null
+   },
+   {
+    "stt": 135,
+    "ho_ten": "Vũ Ngọc Quang",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0903448072",
+    "ghi_chu": null
+   },
+   {
+    "stt": 136,
+    "ho_ten": "Chu Thanh Long",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0904166966",
+    "ghi_chu": null
+   },
+   {
+    "stt": 137,
+    "ho_ten": "Trần Nguyên Lý",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0987255266",
+    "ghi_chu": null
+   },
+   {
+    "stt": 138,
+    "ho_ten": "Phạm Hằng Nga",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0973989120",
+    "ghi_chu": null
+   },
+   {
+    "stt": 139,
+    "ho_ten": "Lê Tiến Dũng",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0986697077",
+    "ghi_chu": null
+   },
+   {
+    "stt": 140,
+    "ho_ten": "Nguyễn Minh Hoa",
+    "chuc_vu": "Chi hội trưởng Chi hội PN",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0904699268",
+    "ghi_chu": null
+   }
+  ],
+  "21": [
+   {
+    "stt": 141,
+    "ho_ten": "Lê Mai Sơn",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0989389499",
+    "ghi_chu": null
+   },
+   {
+    "stt": 142,
+    "ho_ten": "Nguyễn Ngọc Minh",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0906192552",
+    "ghi_chu": null
+   },
+   {
+    "stt": 143,
+    "ho_ten": "Đặng Quang Hoa",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0912377943",
+    "ghi_chu": null
+   },
+   {
+    "stt": 144,
+    "ho_ten": "Hoàng Tuấn Phong",
+    "chuc_vu": "Phó Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0912377943",
+    "ghi_chu": null
+   },
+   {
+    "stt": 145,
+    "ho_ten": "Nguyễn Thị Thu",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0915081957",
+    "ghi_chu": null
+   },
+   {
+    "stt": 146,
+    "ho_ten": "Nguyễn Đức Hòa",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0913214994",
+    "ghi_chu": null
+   },
+   {
+    "stt": 147,
+    "ho_ten": "Nguyễn Thị Mỹ Hạnh",
+    "chuc_vu": "Chi hội trưởng Chi hội PN",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0903201477",
+    "ghi_chu": null
+   }
+  ],
+  "22": [
+   {
+    "stt": 148,
+    "ho_ten": "Phạm Thị Huệ",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0986937788",
+    "ghi_chu": null
+   },
+   {
+    "stt": 149,
+    "ho_ten": "Bùi Hà Đức Anh",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0902026686",
+    "ghi_chu": null
+   },
+   {
+    "stt": 150,
+    "ho_ten": "Phùng Thị Kim Thoa",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0904139819",
+    "ghi_chu": null
+   },
+   {
+    "stt": 151,
+    "ho_ten": "Phạm Hồng Hà",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0966393333",
+    "ghi_chu": null
+   },
+   {
+    "stt": 152,
+    "ho_ten": "Vũ Phương Linh",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0363055530",
+    "ghi_chu": null
+   },
+   {
+    "stt": 153,
+    "ho_ten": "Nguyễn Thị Tố Nga",
+    "chuc_vu": "Tổ phó Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0982188068",
+    "ghi_chu": null
+   },
+   {
+    "stt": 154,
+    "ho_ten": "Hà Huy Cận",
+    "chuc_vu": "Chi ủy viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0983430007",
+    "ghi_chu": null
+   }
+  ],
+  "23": [
+   {
+    "stt": 155,
+    "ho_ten": "Nguyễn Thị Tính",
+    "chuc_vu": "Bí thư Chi bộ",
+    "chuc_vu_to_cd": "Tổ trưởng",
+    "dt": "0943520648",
+    "ghi_chu": null
+   },
+   {
+    "stt": 156,
+    "ho_ten": "Lê Văn Đảm",
+    "chuc_vu": "CSKV",
+    "chuc_vu_to_cd": "Tổ phó",
+    "dt": "0988848340",
+    "ghi_chu": null
+   },
+   {
+    "stt": 157,
+    "ho_ten": "Lê Xuân Sính",
+    "chuc_vu": "Trưởng ban CTMT",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0912243859",
+    "ghi_chu": null
+   },
+   {
+    "stt": 158,
+    "ho_ten": "Vi Thị Hồng Thoa",
+    "chuc_vu": "Tổ trưởng Tổ dân phố",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0376212329",
+    "ghi_chu": null
+   },
+   {
+    "stt": 159,
+    "ho_ten": "Hoàng Thanh Sơn",
+    "chuc_vu": "Bí thư Chi đoàn",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0968606911",
+    "ghi_chu": null
+   },
+   {
+    "stt": 160,
+    "ho_ten": "Nguyễn Vân Anh",
+    "chuc_vu": "Đảng viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0923611866",
+    "ghi_chu": null
+   },
+   {
+    "stt": 161,
+    "ho_ten": "Đỗ Khắc Nhân",
+    "chuc_vu": "Đoàn viên",
+    "chuc_vu_to_cd": "Thành viên",
+    "dt": "0967804570",
+    "ghi_chu": null
+   }
+  ]
+ }
+}

@@ -29,6 +29,23 @@ export class DataService {
     });
     return { type: "FeatureCollection", features, common: extra._chung || {}, ward: extra._phuong || {} };
   }
+  /** POI: chuẩn hoá toạ độ ([lat,lon] -> [lon,lat]), bỏ điểm lỗi, gán id nếu thiếu. */
+  async getPoi() {
+    const geo = await this.adapter.getLayerGeoJSON("poi").catch(() => ({ features: [] }));
+    const features = [], used = new Set();
+    for (const f of geo.features || []) {
+      const c = f?.geometry?.type === "Point" ? f.geometry.coordinates : null;
+      const p = f?.properties || {};
+      if (!Array.isArray(c) || c.length < 2 || !c.every(Number.isFinite)) { console.warn("POI bỏ qua (toạ độ lỗi):", p.name); continue; }
+      let [x, y] = c;
+      if (x < 90 && y > 90) { [x, y] = [y, x]; console.warn("POI toạ độ đang là [lat, lon], đã tự đảo:", p.name); }
+      let id = p.id || `${p.kind || "poi"}/${features.length + 1}`;
+      while (used.has(id)) id += "_";
+      used.add(id);
+      features.push({ type: "Feature", geometry: { type: "Point", coordinates: [x, y] }, properties: { ...p, id } });
+    }
+    return { type: "FeatureCollection", features };
+  }
   getWard() { return this.adapter.getWard(); }
   getFeatureCollection(layer) { return this.adapter.getLayerGeoJSON(layer); }
 }

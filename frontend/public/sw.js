@@ -1,5 +1,5 @@
 // Service worker: app shell precache + data network-first + OSM tile cache (bounded).
-const VERSION = "v2";
+const VERSION = "v3";
 const SHELL = `shell-${VERSION}`, DATA = `data-${VERSION}`, TILES = "tiles-v1";
 const MAX_TILES = 800;
 const SHELL_FILES = [
@@ -7,10 +7,10 @@ const SHELL_FILES = [
   "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
   "vendor/leaflet/images/marker-icon.png", "vendor/leaflet/images/layers.png",
   "js/main.js", "js/core/config.js", "js/core/dom.js", "js/services/data-service.js",
-  "js/map/map.js", "js/layers/to-dan-pho.js", "js/layers/to-dan-pho-layer.js",
+  "js/map/map.js", "js/layers/to-dan-pho.js", "js/layers/to-dan-pho-layer.js", "js/layers/poi.js", "js/layers/poi-layer.js",
   "js/ui/panel.js", "js/ui/search.js",
 ];
-const DATA_FILES = ["data/to-dan-pho.geojson", "data/tdp-extra.json", "data/thongtinphuong.json"];
+const DATA_FILES = ["data/to-dan-pho.geojson", "data/tdp-extra.json", "data/thongtinphuong.json", "data/poi.geojson"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {

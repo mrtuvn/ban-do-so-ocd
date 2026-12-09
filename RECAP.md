@@ -21,7 +21,7 @@ data/                  nguồn dữ liệu duy nhất
   to-dan-pho.geojson       bản cũ do script tạo (lệch ~100 m đông, ~6 m bắc) – KHÔNG dùng
   tdp-extra.json           thông tin bổ sung từng tổ (người dùng tự nhập); key = số tổ; _chung, _phuong
   thongtinphuong.json      thông tin phường
-  poi.geojson              RỖNG (mẫu) – chờ người dùng cập nhật
+  poi.geojson              10 điểm (người dùng đang cập nhật); toạ độ đang [lat,lon], frontend tự đảo
   to-chuyen-doi-so.json    161 thành viên Tổ CĐS (sinh từ xlsx) – CHƯA công khai (SĐT cá nhân)
   DS-thanh-vien-to-chuyen-doi-so-cong-dong.xlsx
   source/                  DWG/DXF gốc, Excel số hộ, ảnh preview, bản sao lưu geojson cũ
@@ -38,10 +38,11 @@ tools/                 script Python xử lý CAD (đa số là script thăm dò
 2. Người dùng nắn tọa độ → `adj-to-dan-pho.geojson` (dịch ~+100 m Đông). Frontend dùng bản này (`sync-data` copy thành `public/data/to-dan-pho.geojson`).
 3. Frontend chạy tốt (đã test Chrome desktop + mobile bằng iframe 390 px): bản đồ, 23 tổ có màu + số, chọn tổ → panel chi tiết (số hộ, diện tích, bí thư/tổ trưởng/CSKV có nút gọi, giới thiệu), deep link `#/to/N`, tìm kiếm (số tổ, tên người), nút thông tin phường, bật/tắt lớp, định vị GPS, service worker + manifest + `_headers`.
 4. `frontend/README.md` có hướng dẫn chạy và deploy.
+5. (2026-12-09) **Lớp POI + chú thích**: `js/layers/poi.js` (schema kind → icon/màu), `poi-layer.js` (marker divIcon, mỗi kind một layerGroup), `getPoi()` trong data-service (tự đảo [lat,lon]), legend trong thẻ 🗂️ (checkbox + ký hiệu + số lượng), panel chi tiết POI + chỉ đường, tìm kiếm POI, sw.js v3. Đã test Chrome desktop: 10 marker, legend, bật/tắt, panel, tìm kiếm OK; chưa test mobile.
 
 ## Cần làm tiếp (theo thứ tự gợi ý)
 1. **Chờ mockup** từ người dùng → chỉnh UI cho khớp.
-2. **POI**: khi `data/poi.geojson` có dữ liệu → tạo `js/layers/poi.js` (+ icon theo loại: trường học, trạm y tế, công an phường, nhà sinh hoạt cộng đồng, di tích), đăng ký trong `main.js`, thêm vào `sync-data.mjs` và `SHELL_FILES`/`DATA_FILES` trong `sw.js`, popup/panel + bộ lọc loại, cluster nếu nhiều điểm. Sau đó điểm cứu hỏa, bãi đỗ xe (người dùng sẽ đưa nguồn sau).
+2. **POI**: khi người dùng cập nhật xong `poi.geojson` → sửa toạ độ về `[lon,lat]`, rà dữ liệu nghi sai (UBND ghi "phường Đống Đa", `osm` trùng ở 3 trường, `to_dan_pho` rỗng), thêm di tích; sau đó điểm cứu hỏa, bãi đỗ xe. Cân nhắc cluster nếu nhiều điểm, test mobile.
 3. Chưa kiểm tra: PWA offline thật, cache tile, nút GPS, panel thông tin phường (chỉ test chạy, chưa soi kỹ), Lighthouse, deploy thử Cloudflare Pages.
 4. Icon PWA hiện là SVG tạm – cần PNG 192/512 (+ maskable) cho iOS/Android.
 5. Quyết định về dữ liệu công khai: SĐT bí thư/tổ trưởng/CSKV trong `tdp-extra.json` đang hiển thị công khai; `to-chuyen-doi-so.json` chưa đưa lên site (cần hỏi người dùng nếu muốn hiển thị, nên gắn cờ `public` theo trường).

@@ -16,3 +16,10 @@
   text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; padding: 0; }
 .tdp-label::before { display: none; }
 .leaflet-container { font-family: var(--font-sans); background: #e8eef4; }
+
+/* POI markers + legend swatches (same look so the legend matches the map) */
+.poi-marker span, .poi-swatch { display: flex; align-items: center; justify-content: center; border-radius: 9999px; color: #fff; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.45); }
+.poi-marker span { width: 34px; height: 34px; font-size: 18px; line-height: 1; transition: transform .12s; }
+.poi-marker:hover span, .poi-marker.poi-active span { transform: scale(1.18); box-shadow: 0 0 0 3px rgba(15,47,92,.55), 0 1px 4px rgba(0,0,0,.45); }
+.poi-swatch { width: 24px; height: 24px; font-size: 13px; line-height: 1; flex: none; }
+.poi-tip { font-weight: 600; }

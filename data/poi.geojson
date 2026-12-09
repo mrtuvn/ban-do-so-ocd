@@ -1,4 +1,223 @@
 {
+  "_comment": "Thông tin địa điểm trên địa bàn",
  "type": "FeatureCollection",
- "features": []
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "community/tdp-23",
+    "kind": "community",
+    "name": "Nhà sinh hoạt cộng đồng Tổ dân phố 23",
+    "to_dan_pho": 23,
+    "address": "10A Tập thể Nguyễn Ái Quốc",
+    "approx": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.016225,
+     105.819141
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.027865,
+     105.829283
+    ]
+   },
+   "properties": {
+    "kind": "school",
+    "name": "Trường Mầm non Cát Linh",
+    "principal": "Nguyễn Thu Bình",
+    "to_dan_pho": 3,
+    "osm": "way/884063651"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.016705,
+     105.818078
+    ]
+   },
+   "properties": {
+    "kind": "school",
+    "name": "Trường Mầm Non Ô Chợ Dừa",
+    "principal": "Triệu Thị Hằng",
+    "to_dan_pho": 23,
+    "osm": "way/840439575"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.021362,
+     105.820291
+    ]
+   },
+   "properties": {
+    "kind": "school",
+    "principal":"Trịnh Đan Ly",
+    "name": "Trường THCS Nguyễn Trường Tộ",
+    "to_dan_pho": 20,
+    "osm": "node/9593574430"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.023450,
+     105.822566
+    ]
+   },
+   "properties": {
+    "kind": "school",
+    "principal":"PGS.TS Đinh Công Tuấn",
+    "name": "Trường Đại học Văn hóa Hà Nội",
+    "to_dan_pho": 12,
+    "osm": "node/9593574430"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.023315,
+     105.823806
+    ]
+   },
+   "properties": {
+    "kind": "school",
+    "principal":"TS Phạm Hùng Cường",
+    "name": "Trường Đại học Mỹ thuật Công nghiệp",
+    "to_dan_pho": 13,
+    "osm": "node/9593574430"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.028393,
+     105.829273
+    ]
+   },
+   "properties": {
+    "kind": "school",
+    "name": "Trường Tiểu học Cát Linh",
+    "principal": "Bùi Thị Hòa",
+    "to_dan_pho": 3,
+    "osm": "way/840439575"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.028864,
+     105.829251
+    ]
+   },
+   "properties": {
+    "kind": "school",
+    "name": "Trường THCS Cát Linh",
+    "principal": "Lê Hoài Quân",
+    "to_dan_pho": 23,
+    "osm": "way/840439575"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.023921,
+     105.820979
+    ]
+   },
+   "properties": {
+    "kind": "health",
+    "name": "Trạm Y tế Phường",
+    "to_dan_pho": 12,
+    "osm": "way/163711327"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.020554,
+     105.826666
+    ]
+   },
+   "properties": {
+    "kind": "office",
+    "name": "Công an phường Ô Chợ Dừa (Trụ sở chính)",
+    "to_dan_pho": 16,
+    "osm": "way/1350645039"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.017186,
+     105.824769
+    ]
+   },
+   "properties": {
+    "kind": "office",
+    "name": "Đảng ủy - HĐND - UBND phường Ô Chợ Dừa",
+    "to_dan_pho": "",
+    "osm": "node/13136496644"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.020923,
+     105.826567
+    ]
+   },
+   "properties": {
+    "kind": "office",
+    "name": "Ủy ban MTTQ Việt Nam phường",
+    "to_dan_pho": "16",
+    "osm": "node/13136496644"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.026954,
+     105.83302
+    ]
+   },
+   "properties": {
+    "kind": "military-office",
+    "name": "Ban Chỉ huy Quân Sự Phường",
+    "to_dan_pho": 4,
+    "osm": "way/1215063381"
+   }
+  }
+ ]
 }

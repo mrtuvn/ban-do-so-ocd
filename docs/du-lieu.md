@@ -8,7 +8,7 @@ Nguồn duy nhất là thư mục `data/`. Frontend chỉ nhận bản sao qua `
 | `adj-to-dan-pho.geojson` | **chính thức** | 23 polygon tổ dân phố, WGS84 `[lng,lat]`. Người dùng đã nắn tọa độ khớp ảnh nền |
 | `tdp-extra.json` | chính thức | Thông tin bổ sung từng tổ (người dùng tự nhập) |
 | `thongtinphuong.json` | chính thức | Thông tin phường |
-| `poi.geojson` | rỗng (mẫu) | Điểm tiện ích, chờ cập nhật |
+| `poi.geojson` | người dùng đang cập nhật | Điểm tiện ích (trường, y tế, cơ quan…) |
 | `to-chuyen-doi-so.json` | nội bộ | 161 thành viên Tổ CĐS (sinh từ xlsx). **Không đưa lên site** vì có SĐT cá nhân |
 | `to-dan-pho.geojson` | **bỏ** | Bản do script tạo, lệch ~100 m về đông, ~6 m về bắc |
 | `DS-thanh-vien-to-chuyen-doi-so-cong-dong.xlsx` | nguồn | QĐ 1374/QĐ-UBND ngày 03/08/2026 |
@@ -44,8 +44,20 @@ Quy ước: `nhan_khau = 0` hoặc `dia_diem_sinh_hoat = "-"` nghĩa là chưa c
 ## `thongtinphuong.json`
 Mã xã, trung tâm hành chính, diện tích (1,83 km²), dân số, bí thư, chủ tịch UBND, MTTQ, danh sách phường sáp nhập, liên kết. Hiển thị ở panel "Thông tin phường". Diện tích phường lớn hơn tổng 23 tổ (~1,53 km²) vì tính cả hồ/đường ngoài ranh tổ.
 
-## `poi.geojson` (chưa có dữ liệu)
-Dự kiến FeatureCollection điểm: trường học, trạm y tế, công an phường, nhà sinh hoạt cộng đồng, di tích; sau đó cứu hỏa, bãi đỗ xe. Mô hình đề xuất: `properties = { id, name, type, status, meta:{...} }` với `type` quyết định icon, giống lớp tổ dân phố.
+## `poi.geojson`
+FeatureCollection các `Point`, thuộc tính **phẳng**:
+
+| Trường | Ý nghĩa |
+|---|---|
+| `kind` | loại điểm, quyết định icon/màu/chú thích (xem bảng dưới) |
+| `name` | tên (bắt buộc) |
+| `id` | tuỳ chọn; thiếu thì tự gán |
+| `address`, `principal` (hiệu trưởng), `phone`/`dien_thoai`, `to_dan_pho` (số tổ, link sang tổ), `approx` (true = vị trí gần đúng) | hiển thị ở panel |
+| trường khác | tự hiện ở panel (key đổi `_` thành khoảng trắng), `osm` bị ẩn |
+
+`kind` đã khai báo trong `frontend/public/js/layers/poi.js`: `school`, `health`, `office`, `military-office`, `community`, `heritage`, `fire`, `parking`. `kind` lạ vẫn hiển thị (icon 📍 xám, nhãn = tên kind). Thêm loại mới = thêm 1 dòng trong `poi.kinds`. Chú thích (legend) chỉ liệt kê loại có trong dữ liệu, kèm số lượng, và dùng làm bộ lọc bật/tắt.
+
+**Toạ độ phải là `[kinh độ, vĩ độ]`** (vd `[105.82, 21.02]`). File hiện đang ghi `[lat, lon]`; frontend tự đảo và ghi `console.warn`, nên nên sửa luôn trong file nguồn.
 
 ## Quy trình tạo ranh giới từ CAD (đã thực hiện)
 1. Máy chỉ đọc được **DXF** (không đọc DWG). File mới nhất: `source/Bản đồ 23 tổ dân phố-8122026.dxf`.

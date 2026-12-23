@@ -37,6 +37,6 @@ export function wardNodes(ward, extra) {
       x.email ? h("div", { class: "text-sm" }, "Email: ", h("a", { href: "mailto:" + x.email, class: "text-brand-600 underline" }, x.email)) : null));
   }
   if (ward?.sat_nhap_tu) nodes.push(h("details", { class: "rounded-xl border border-slate-200 px-3 py-2" }, h("summary", { class: "cursor-pointer text-sm font-semibold text-slate-700" }, "Sáp nhập từ"), h("p", { class: "mt-2 text-sm text-slate-600" }, ward.sat_nhap_tu)));
-  if (ward?.link) nodes.push(h("a", { href: ward.link, target: "_blank", rel: "noopener", class: "text-sm text-brand-600 underline" }, "Trang thông tin của phường"));
+  //if (ward?.link) nodes.push(h("a", { href: ward.link, target: "_blank", rel: "noopener", class: "text-sm text-brand-600 underline" }, "Trang thông tin của phường"));
   return nodes;
 }

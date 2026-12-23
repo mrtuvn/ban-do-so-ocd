@@ -7,6 +7,8 @@ export const CONFIG = {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
     maxZoom: 19,
   },
+  // Veil over everything outside the ward (keeps context, hides clutter)
+  mask: { color: "#eef1f5", opacity: 0.85 },
   view: { minZoom: 14, maxZoom: 19, boundsPadding: 0.01 },
   dataBase: "data/",          // FileAdapter base path. ApiAdapter later: "/api/"
 };

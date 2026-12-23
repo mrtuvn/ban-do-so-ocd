@@ -32,9 +32,9 @@
    "properties": {
     "kind": "school",
     "name": "Trường Mầm non Cát Linh",
+    "osm": "way/939977307",
     "principal": "Nguyễn Thu Bình",
-    "to_dan_pho": 3,
-    "osm": "way/884063651"
+    "to_dan_pho": 3
    }
   },
   {
@@ -49,9 +49,9 @@
    "properties": {
     "kind": "school",
     "name": "Trường Mầm Non Ô Chợ Dừa",
+    "osm": "way/1548790953",
     "principal": "Triệu Thị Hằng",
-    "to_dan_pho": 23,
-    "osm": "way/840439575"
+    "to_dan_pho": 23
    }
   },
   {
@@ -67,8 +67,8 @@
     "kind": "school",
     "principal":"Trịnh Đan Ly",
     "name": "Trường THCS Nguyễn Trường Tộ",
-    "to_dan_pho": 20,
-    "osm": "node/9593574430"
+    "osm": "way/194852647",
+    "to_dan_pho": 20
    }
   },
   {
@@ -84,8 +84,7 @@
     "kind": "school",
     "principal":"PGS.TS Đinh Công Tuấn",
     "name": "Trường Đại học Văn hóa Hà Nội",
-    "to_dan_pho": 12,
-    "osm": "node/9593574430"
+    "to_dan_pho": 12
    }
   },
   {
@@ -101,8 +100,8 @@
     "kind": "school",
     "principal":"TS Phạm Hùng Cường",
     "name": "Trường Đại học Mỹ thuật Công nghiệp",
-    "to_dan_pho": 13,
-    "osm": "node/9593574430"
+    "osm": "way/862095210",
+    "to_dan_pho": 13
    }
   },
   {
@@ -117,9 +116,9 @@
    "properties": {
     "kind": "school",
     "name": "Trường Tiểu học Cát Linh",
+    "osm": "way/909125235",
     "principal": "Bùi Thị Hòa",
-    "to_dan_pho": 3,
-    "osm": "way/840439575"
+    "to_dan_pho": 3
    }
   },
   {
@@ -134,9 +133,9 @@
    "properties": {
     "kind": "school",
     "name": "Trường THCS Cát Linh",
+    "osm": "way/909125236",
     "principal": "Lê Hoài Quân",
-    "to_dan_pho": 23,
-    "osm": "way/840439575"
+    "to_dan_pho": 3
    }
   },
   {
@@ -151,8 +150,58 @@
    "properties": {
     "kind": "health",
     "name": "Trạm Y tế Phường",
-    "to_dan_pho": 12,
-    "osm": "way/163711327"
+    "to_dan_pho": 12
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.028992,
+     105.827714
+    ]
+   },
+   "properties": {
+    "kind": "office",
+    "name": "Công an phường Ô Chợ Dừa (Bộ phận tiếp nhận thủ tục hành chính về cư trú)",
+    "osm": "way/1197716023",
+    "address": "Số 216 Phố Hào Nam",
+    "to_dan_pho": 3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.026344,
+     105.827149
+    ]
+   },
+   "properties": {
+    "kind": "office",
+    "name": "Công an phường Ô Chợ Dừa (Bộ phận tiếp nhận và xử lý vi phạm hành chính trong lĩnh vực trật tự, đăng ký xe)",
+    "osm": "node/14244798945",
+    "address": "Số 63 Phố Vũ Thạnh",
+    "to_dan_pho": 3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.024137,
+     105.832416
+    ]
+   },
+   "properties": {
+    "kind": "office",
+    "name": "Tổ An ninh nhân dân",
+    "osm": "way/1246769489",
+    "address": "Số 162 Phố Tôn Đức Thắng",
+    "to_dan_pho": 9
    }
   },
   {
@@ -167,8 +216,9 @@
    "properties": {
     "kind": "office",
     "name": "Công an phường Ô Chợ Dừa (Trụ sở chính)",
-    "to_dan_pho": 16,
-    "osm": "way/1350645039"
+    "osm": "way/1040776479",
+    "address": "Số 96 Phố Ô Chợ Dừa",
+    "to_dan_pho": 16
    }
   },
   {
@@ -183,8 +233,8 @@
    "properties": {
     "kind": "office",
     "name": "Đảng ủy - HĐND - UBND phường Ô Chợ Dừa",
-    "to_dan_pho": "",
-    "osm": "node/13136496644"
+    "osm": "node/13136496645",
+    "to_dan_pho": ""
    }
   },
   {
@@ -199,8 +249,8 @@
    "properties": {
     "kind": "office",
     "name": "Ủy ban MTTQ Việt Nam phường",
-    "to_dan_pho": "16",
-    "osm": "node/13136496644"
+    "osm": "way/1114999311",
+    "to_dan_pho": 16
    }
   },
   {
@@ -215,8 +265,7 @@
    "properties": {
     "kind": "military-office",
     "name": "Ban Chỉ huy Quân Sự Phường",
-    "to_dan_pho": 4,
-    "osm": "way/1215063381"
+    "to_dan_pho": 4
    }
   }
  ]

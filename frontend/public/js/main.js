@@ -37,6 +37,7 @@ async function boot() {
   mapView.lockTo(tdp.bounds());
   mapView.padding = { top: 70, bottom: 20, left: 20, right: 20 };
   mapView.fit(tdp.bounds());
+  mapView.setFocusMask(fc);   // after the first fit: needs a map view
   // POI layer: one Leaflet group per kind, shown above the polygons
   poi = createPoiLayer(poiFc, {
     onSelect(feature, latlng) {

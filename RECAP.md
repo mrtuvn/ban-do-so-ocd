@@ -1,4 +1,4 @@
-# RECAP – Bản đồ số phường Ô Chợ Dừa (cập nhật 2026-12-08)
+# RECAP – Bản đồ số phường Ô Chợ Dừa (cập nhật 2026-12-23)
 
 Đọc file này đầu tiên khi mở session mới. Ngôn ngữ làm việc với người dùng: tiếng Việt.
 
@@ -40,8 +40,15 @@ tools/                 script Python xử lý CAD (đa số là script thăm dò
 4. `frontend/README.md` có hướng dẫn chạy và deploy.
 5. (2026-12-09) **Lớp POI + chú thích**: `js/layers/poi.js` (schema kind → icon/màu), `poi-layer.js` (marker divIcon, mỗi kind một layerGroup), `getPoi()` trong data-service (tự đảo [lat,lon]), legend trong thẻ 🗂️ (checkbox + ký hiệu + số lượng), panel chi tiết POI + chỉ đường, tìm kiếm POI, sw.js v3. Đã test Chrome desktop: 10 marker, legend, bật/tắt, panel, tìm kiếm OK; chưa test mobile.
 
+6. (2026-12-23) **Rà dữ liệu POI + làm mờ ngoài phường**: kiểm tra `osm` qua API OSM (đa số id sai/đã xoá/trùng → đã gỡ, chỉ giữ UBND `node/13136496644` và công an trụ sở `way/1350645039`); kiểm tra `to_dan_pho` bằng point-in-polygon (sửa THCS Cát Linh 23→3). `MapView.setFocusMask()` (map.js) phủ lớp mờ `CONFIG.mask` lên mọi thứ ngoài 23 tổ (canvas destination-out). sw.js v5. Đã test desktop + iframe 390 px.
+
+## Quyết định mới (2026-12-23)
+- **Không làm backend** vào lúc này (chốt). Giữ UI hiện tại, chưa cập nhật mockup. Chưa thêm di tích / cứu hỏa / bãi đỗ xe.
+- Vùng ngoài phường hiển thị tối thiểu (lớp mờ). Không hiển thị chi tiết ngoài ranh giới.
+- Trụ sở UBND phường dùng chung với UBND phường Đống Đa → địa chỉ/tên OSM ghi "phường Đống Đa" **không phải lỗi**; điểm UBND nằm ngoài ranh giới 23 tổ (~115 m), `to_dan_pho` để trống là đúng.
+
 ## Cần làm tiếp (theo thứ tự gợi ý)
-1. **Chờ mockup** từ người dùng → chỉnh UI cho khớp.
+1. Chờ mockup từ người dùng (chưa vội, giữ UI hiện tại).
 2. **POI**: khi người dùng cập nhật xong `poi.geojson` → sửa toạ độ về `[lon,lat]`, rà dữ liệu nghi sai (UBND ghi "phường Đống Đa", `osm` trùng ở 3 trường, `to_dan_pho` rỗng), thêm di tích; sau đó điểm cứu hỏa, bãi đỗ xe. Cân nhắc cluster nếu nhiều điểm, test mobile.
 3. Chưa kiểm tra: PWA offline thật, cache tile, nút GPS, panel thông tin phường (chỉ test chạy, chưa soi kỹ), Lighthouse, deploy thử Cloudflare Pages.
 4. Icon PWA hiện là SVG tạm – cần PNG 192/512 (+ maskable) cho iOS/Android.

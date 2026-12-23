@@ -23,3 +23,6 @@
 .poi-marker:hover span, .poi-marker.poi-active span { transform: scale(1.18); box-shadow: 0 0 0 3px rgba(15,47,92,.55), 0 1px 4px rgba(0,0,0,.45); }
 .poi-swatch { width: 24px; height: 24px; font-size: 13px; line-height: 1; flex: none; }
 .poi-tip { font-weight: 600; }
+
+/* Offline street map labels */
+.road-label span { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; font-size: 11px; font-weight: 600; color: #64748b; text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; pointer-events: none; }

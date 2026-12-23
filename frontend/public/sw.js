@@ -1,16 +1,16 @@
 // Service worker: app shell precache + data network-first + OSM tile cache (bounded).
-const VERSION = "v7";
+const VERSION = "v12";
 const SHELL = `shell-${VERSION}`, DATA = `data-${VERSION}`, TILES = "tiles-v1";
-const MAX_TILES = 800;
+const MAX_TILES = 2500;
 const SHELL_FILES = [
   "./", "index.html", "app.css", "manifest.webmanifest", "icons/icon.svg",
   "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
   "vendor/leaflet/images/marker-icon.png", "vendor/leaflet/images/layers.png",
   "js/main.js", "js/core/config.js", "js/core/dom.js", "js/services/data-service.js",
-  "js/map/map.js", "js/layers/to-dan-pho.js", "js/layers/to-dan-pho-layer.js", "js/layers/poi.js", "js/layers/poi-layer.js",
+  "js/map/map.js", "js/layers/to-dan-pho.js", "js/layers/to-dan-pho-layer.js", "js/layers/poi.js", "js/layers/poi-layer.js", "js/layers/offline-roads.js", "js/services/routing.js", "js/ui/location.js", "js/ui/navigation.js",
   "js/ui/panel.js", "js/ui/search.js",
 ];
-const DATA_FILES = ["data/to-dan-pho.geojson", "data/tdp-extra.json", "data/thongtinphuong.json", "data/poi.geojson"];
+const DATA_FILES = ["data/to-dan-pho.geojson", "data/tdp-extra.json", "data/thongtinphuong.json", "data/poi.geojson", "data/duong-di.json"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {

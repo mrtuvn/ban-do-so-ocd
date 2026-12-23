@@ -42,6 +42,19 @@ tools/                 script Python xử lý CAD (đa số là script thăm dò
 
 6. (2026-12-23) **Rà dữ liệu POI + làm mờ ngoài phường**: kiểm tra `osm` qua API OSM (đa số id sai/đã xoá/trùng → đã gỡ, chỉ giữ UBND `node/13136496644` và công an trụ sở `way/1350645039`); kiểm tra `to_dan_pho` bằng point-in-polygon (sửa THCS Cát Linh 23→3). `MapView.setFocusMask()` (map.js) phủ lớp mờ `CONFIG.mask` lên mọi thứ ngoài 23 tổ (canvas destination-out). sw.js v5. Đã test desktop + iframe 390 px.
 
+7. (2026-12-23) **Chỉ đường + bản đồ offline + xin quyền vị trí**:
+   - `data/duong-di.json` (sinh bởi `tools/build_roads.py`, cần mạng; đồ thị đường OSM quanh phường +350 m, ~700 KB) → `services/routing.js` (A*, 2 chế độ đi bộ / xe máy tôn trọng đường một chiều, bước rẽ theo tên đường) chạy hoàn toàn trên thiết bị.
+   - `ui/location.js`: **không tự lấy vị trí**. Bấm 📍 hoặc "Chỉ đường" → kiểm tra Permissions API: đã cấp thì dùng luôn; chưa quyết định thì hộp thoại giải thích, chọn "Cho phép/Không"; bị chặn thì hướng dẫn mở lại. Vị trí không gửi đi, không lưu.
+   - `ui/navigation.js`: panel `#nav-panel`, nút "Bắt đầu dẫn đường" mới bật watchPosition (banner bước tiếp theo, tính lại đường khi lệch >60 m, báo đến nơi).
+   - `layers/offline-roads.js`: tự vẽ đường + tên phố khi mất mạng / ô OSM không tải được (huy hiệu "Đang ngoại tuyến"). SW v11 precache dữ liệu đường; ảnh nền OSM giờ tải CORS (`crossOrigin`) nên SW mới cache được (trước đây là opaque nên không cache).
+   - Ảnh nền OSM chỉ có sẵn offline ở vùng đã xem khi có mạng (không tải hàng loạt vì chính sách tile OSM); vùng chưa xem dùng bản đồ tự vẽ.
+   - Cập nhật dữ liệu đường: chạy lại `python -I tools/build_roads.py` rồi `npm run sync-data`.
+
+## Nguyên tắc riêng tư về vị trí (người dùng chốt 2026-12-23 – KHÔNG được vi phạm khi sửa code)
+- Chỉ dùng vị trí để dẫn đường/hiển thị bạn trên bản đồ. Không lưu (không localStorage/IndexedDB/cookie), không gửi đi đâu (không fetch/beacon kèm toạ độ; link Google Maps chỉ chứa điểm đến), không phân tích/theo dõi.
+- Không tự lấy vị trí: chỉ gọi geolocation sau khi người dùng bấm 📍/"Chỉ đường" VÀ đồng ý (qua `ensureLocationPermission`). Không dùng `map.locate()` hay gọi `navigator.geolocation` trực tiếp ngoài `ui/location.js`.
+- Chỉ khi đang mở ứng dụng: theo dõi liên tục dừng ngay khi ẩn tab/khoá màn hình/pagehide và KHÔNG tự bật lại; kết thúc chỉ đường thì xoá dấu vị trí. Có chỉ báo "đang dùng vị trí" khi theo dõi. `_headers`: `Permissions-Policy: geolocation=(self)`.
+
 ## Quyết định mới (2026-12-23)
 - **Không làm backend** vào lúc này (chốt). Giữ UI hiện tại, chưa cập nhật mockup. Chưa thêm di tích / cứu hỏa / bãi đỗ xe.
 - Vùng ngoài phường hiển thị tối thiểu (lớp mờ). Không hiển thị chi tiết ngoài ranh giới.

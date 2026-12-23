@@ -7,5 +7,6 @@ const files = [
   ["../data/tdp-extra.json", "public/data/tdp-extra.json"],
   ["../data/thongtinphuong.json", "public/data/thongtinphuong.json"],
   ["../data/poi.geojson", "public/data/poi.geojson"],
+  ["../data/duong-di.json", "public/data/duong-di.json"],
 ];
 for (const [from, to] of files) { cpSync(from, to); console.log("data:", to); }

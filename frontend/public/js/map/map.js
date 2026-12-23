@@ -5,7 +5,8 @@ export class MapView {
   constructor(el) {
     this.map = L.map(el, { zoomControl: false, minZoom: CONFIG.view.minZoom, maxZoom: CONFIG.view.maxZoom, preferCanvas: false, zoomSnap: 0.25, zoomDelta: 0.5 });
     L.control.zoom({ position: "bottomright" }).addTo(this.map);
-    L.tileLayer(CONFIG.tiles.url, { attribution: CONFIG.tiles.attribution, maxZoom: CONFIG.tiles.maxZoom }).addTo(this.map);
+    // crossOrigin: tiles load as CORS (not opaque) so the service worker can cache them for offline use
+    this.tiles = L.tileLayer(CONFIG.tiles.url, { attribution: CONFIG.tiles.attribution, maxZoom: CONFIG.tiles.maxZoom, crossOrigin: true }).addTo(this.map);
     this.layers = new Map();
     this.padding = { top: 70, bottom: 20, left: 20, right: 20 };
   }
@@ -41,6 +42,4 @@ export class MapView {
     map.on("move zoom viewreset resize", draw); draw();
   }
   lockTo(bounds) { this.map.setMaxBounds(bounds.pad(CONFIG.view.boundsPadding * 10)); }
-  locate() { this.map.locate({ setView: true, maxZoom: 17, enableHighAccuracy: true }); }
-  onLocation(cb, err) { this.map.on("locationfound", cb); this.map.on("locationerror", err); }
 }

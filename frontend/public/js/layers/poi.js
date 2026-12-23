@@ -26,7 +26,7 @@ export const poi = {
   known: ["id", "kind", "name", "address", "principal", "to_dan_pho", "approx", "osm", "phone", "dien_thoai"],
   labels: { principal: "Hiệu trưởng", address: "Địa chỉ" },
 
-  renderBody(p, [lon, lat], { onGoToTo } = {}) {
+  renderBody(p, [lon, lat], { onGoToTo, onNavigate } = {}) {
     const d = this.kindOf(p.kind);
     const row = (k, v) => v ? h("div", { class: "flex gap-3 py-1.5 text-sm" }, h("div", { class: "w-28 shrink-0 text-slate-500" }, k), h("div", { class: "min-w-0 text-slate-800" }, v)) : null;
     const to = p.to_dan_pho !== "" && p.to_dan_pho != null ? Number(p.to_dan_pho) : null;
@@ -42,7 +42,8 @@ export const poi = {
       .map(([k, v]) => row(this.labels[k] || k.replace(/_/g, " "), String(v)));
     const nodes = [h("div", { class: "divide-y divide-slate-100" }, ...rows, ...extra)];
     if (p.approx) nodes.push(h("p", { class: "rounded-lg bg-amber-50 px-3 py-2 text-xs text-amber-800" }, "Vị trí trên bản đồ chỉ mang tính gần đúng."));
-    nodes.push(h("a", { href: `https://www.google.com/maps/dir/?api=1&destination=${lat},${lon}`, target: "_blank", rel: "noopener", class: "inline-flex items-center gap-1 rounded-xl bg-brand-600 px-3 py-2 text-sm font-medium text-white hover:bg-brand-700" }, "🧭 Chỉ đường"));
+    nodes.push(h("button", { type: "button", class: "inline-flex items-center gap-1 rounded-xl bg-brand-600 px-3 py-2 text-sm font-medium text-white hover:bg-brand-700", onclick: () => onNavigate?.({ lat, lon, name: this.title(p) }) }, "🧭 Chỉ đường"));
+    if (navigator.onLine !== false) nodes.push(h("a", { href: `https://www.google.com/maps/dir/?api=1&destination=${lat},${lon}`, target: "_blank", rel: "noopener", class: "ml-3 text-sm text-brand-600 underline" }, "Google Maps"));
     return nodes;
   },
 };

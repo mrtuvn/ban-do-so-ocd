@@ -10,7 +10,7 @@ npm install
 npm run build        # = vendor + sync-data + build:css
 npm run serve        # http://localhost:8080
 ```
-Khi sửa class Tailwind trong `index.html` hoặc `public/js/**`: chạy `npm run dev:css` (terminal riêng) hoặc `npm run build:css`. Tailwind quét `public/index.html` và `public/js` (khai báo bằng `@source` trong `src/styles/input.css`), nên class mới chỉ xuất hiện sau khi build lại.
+Khi sửa class Tailwind trong `index.html`, `map.html` hoặc `public/js/**`: chạy `npm run dev:css` (terminal riêng) hoặc `npm run build:css`. Tailwind quét `public/index.html`, `public/map.html` và `public/js` (khai báo bằng `@source` trong `src/styles/input.css`), nên class mới chỉ xuất hiện sau khi build lại.
 
 ## Cập nhật dữ liệu
 1. Sửa file trong `data/` (`adj-to-dan-pho.geojson`, `tdp-extra.json`, `thongtinphuong.json`).

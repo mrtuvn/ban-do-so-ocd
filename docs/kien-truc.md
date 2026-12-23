@@ -15,7 +15,8 @@ frontend/
   scripts/                 vendor.mjs, sync-data.mjs, serve.mjs
   src/styles/input.css     đầu vào Tailwind (theme màu brand, style tooltip nhãn tổ)
   public/                  THƯ MỤC PHÁT HÀNH
-    index.html             khung trang (Tailwind class trực tiếp)
+    index.html             PORTAL: h1 "Ứng dụng Ô Chợ Dừa Số" + lưới biểu tượng ứng dụng (hiện có: Bản đồ số → map.html)
+    map.html               màn hình bản đồ (Tailwind class trực tiếp)
     app.css                sinh ra bởi Tailwind (không sửa tay)
     sw.js, manifest.webmanifest, _headers, icons/icon.svg
     vendor/leaflet/        sinh ra bởi `npm run vendor`
@@ -66,7 +67,7 @@ FileAdapter → DataService.getToDanPho(): gộp feature + extra theo số tổ
 - Biểu tượng hiện là SVG tạm; iOS cần PNG (xem RECAP).
 
 ## Triển khai
-Cloudflare Pages: build `cd frontend && npm install && npm run build`, output `frontend/public`. `_headers`: `sw.js` và `index.html` không cache, `vendor/*` cache 1 năm, `data/*` cache 5 phút.
+Cloudflare Pages: build `cd frontend && npm install && npm run build`, output `frontend/public`. `_headers`: `sw.js`, `index.html` và `map.html` không cache, `vendor/*` cache 1 năm, `data/*` cache 5 phút.
 
 ## Giai đoạn 2 (dự kiến, chưa làm)
 `backend/` riêng: Node + PostgreSQL/PostGIS, JSONB cho thuộc tính mở rộng; tài khoản admin/leader/staff, phạm vi dữ liệu theo tổ, CRUD, audit. Frontend chỉ thêm `ApiAdapter` và lớp auth; trường dữ liệu có thể gắn cờ `public` để ẩn thông tin nhạy cảm theo vai trò.

@@ -1,9 +1,9 @@
 // Service worker: app shell precache + data network-first + OSM tile cache (bounded).
-const VERSION = "v12";
+const VERSION = "v14";
 const SHELL = `shell-${VERSION}`, DATA = `data-${VERSION}`, TILES = "tiles-v1";
 const MAX_TILES = 2500;
 const SHELL_FILES = [
-  "./", "index.html", "app.css", "manifest.webmanifest", "icons/icon.svg",
+  "./", "index.html", "map.html", "app.css", "manifest.webmanifest", "icons/icon.svg",
   "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
   "vendor/leaflet/images/marker-icon.png", "vendor/leaflet/images/layers.png",
   "js/main.js", "js/core/config.js", "js/core/dom.js", "js/services/data-service.js",

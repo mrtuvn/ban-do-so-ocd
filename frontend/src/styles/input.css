@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @source "../../public/index.html";
+@source "../../public/map.html";
 @source "../../public/js";
 
 @theme {

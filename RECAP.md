@@ -50,6 +50,8 @@ tools/                 script Python xử lý CAD (đa số là script thăm dò
    - Ảnh nền OSM chỉ có sẵn offline ở vùng đã xem khi có mạng (không tải hàng loạt vì chính sách tile OSM); vùng chưa xem dùng bản đồ tự vẽ.
    - Cập nhật dữ liệu đường: chạy lại `python -I tools/build_roads.py` rồi `npm run sync-data`.
 
+8. (2026-12-23) **Portal + ẩn dữ liệu tổ**: `index.html` giờ là portal (h1 "Ứng dụng Ô Chợ Dừa Số", biểu tượng "Bản đồ số" → `map.html`; thêm ứng dụng = thêm thẻ `<a>` trong lưới). Bản đồ chuyển nguyên sang `map.html`; link cũ `/#/to/N` tự chuyển sang `map.html#/to/N`. Panel chi tiết tổ: Số hộ, Diện tích và Giới thiệu đang ẩn bằng `hidden: true` trong `js/layers/to-dan-pho.js` (bỏ cờ để hiện lại; dữ liệu giữ nguyên). Tailwind quét cả `map.html`. Nút 🏠 (`#home-btn`, góc trên trái `map.html`) quay về portal. SW v14.
+
 ## Nguyên tắc riêng tư về vị trí (người dùng chốt 2026-12-23 – KHÔNG được vi phạm khi sửa code)
 - Chỉ dùng vị trí để dẫn đường/hiển thị bạn trên bản đồ. Không lưu (không localStorage/IndexedDB/cookie), không gửi đi đâu (không fetch/beacon kèm toạ độ; link Google Maps chỉ chứa điểm đến), không phân tích/theo dõi.
 - Không tự lấy vị trí: chỉ gọi geolocation sau khi người dùng bấm 📍/"Chỉ đường" VÀ đồng ý (qua `ensureLocationPermission`). Không dùng `map.locate()` hay gọi `navigator.geolocation` trực tiếp ngoài `ui/location.js`.

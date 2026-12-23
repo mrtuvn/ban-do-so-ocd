@@ -1,7 +1,7 @@
 {
-  "name": "Bản đồ số phường Ô Chợ Dừa",
-  "short_name": "Bản đồ Ô Chợ Dừa",
-  "description": "Bản đồ số các tổ dân phố phường Ô Chợ Dừa, Hà Nội",
+  "name": "Ứng dụng Ô Chợ Dừa Số",
+  "short_name": "Ô Chợ Dừa Số",
+  "description": "Cổng ứng dụng số phường Ô Chợ Dừa, Hà Nội (bản đồ số các tổ dân phố)",
   "lang": "vi",
   "start_url": "./",
   "scope": "./",

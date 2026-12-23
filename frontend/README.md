@@ -16,7 +16,7 @@ Khi sửa JS/CSS, tăng `VERSION` trong `public/sw.js` (hoặc DevTools > Applic
 ## Cloudflare Pages
 - Build command: `cd frontend && npm install && npm run build`
 - Build output directory: `frontend/public`
-- `public/_headers` đã cấu hình cache (sw.js và index.html no-cache).
+- `public/_headers` đã cấu hình cache (sw.js, index.html và map.html no-cache).
 
 ## Dữ liệu (nguồn = `../data`)
 | File | Dùng cho | Ghi chú |

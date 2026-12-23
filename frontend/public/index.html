@@ -3,77 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Bản đồ số phường Ô Chợ Dừa</title>
-  <meta name="description" content="Bản đồ số 23 tổ dân phố phường Ô Chợ Dừa, Hà Nội.">
+  <title>Ứng dụng Ô Chợ Dừa Số</title>
+  <meta name="description" content="Cổng ứng dụng số phường Ô Chợ Dừa, Hà Nội: bản đồ số 23 tổ dân phố.">
   <meta name="theme-color" content="#1659ad">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon.svg">
-  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="app.css">
 </head>
-<body class="h-dvh overflow-hidden bg-slate-100 font-sans text-slate-800">
-  <div id="map" class="absolute inset-0 z-0"></div>
+<body class="min-h-dvh bg-gradient-to-b from-brand-50 to-slate-100 font-sans text-slate-800">
+  <main class="mx-auto flex min-h-dvh max-w-3xl flex-col items-center px-5 pb-[max(2rem,env(safe-area-inset-bottom))] pt-[max(3rem,env(safe-area-inset-top))]">
+    <h1 class="text-center text-3xl font-bold leading-tight text-brand-900 sm:text-4xl">Ứng dụng Ô Chợ Dừa Số</h1>
+    <p class="mt-2 text-center text-sm text-slate-500">Phường Ô Chợ Dừa, Hà Nội</p>
 
-  <!-- Top bar -->
-  <header class="pointer-events-none absolute inset-x-0 top-0 z-[1200] flex items-start gap-2 p-2 pt-[max(0.5rem,env(safe-area-inset-top))]">
-    <div class="pointer-events-auto relative min-w-0 flex-1 md:max-w-md">
-      <div class="flex items-center gap-2 rounded-2xl bg-white/95 px-3 shadow-lg ring-1 ring-black/5 backdrop-blur">
-        <button id="reset-btn" type="button" class="shrink-0 text-xl" aria-label="Về toàn cảnh phường" title="Toàn cảnh phường">🗺️</button>
-        <input id="search" type="search" autocomplete="off" placeholder="Tìm tổ dân phố, tổ trưởng…" class="h-11 min-w-0 flex-1 bg-transparent text-sm outline-none placeholder:text-slate-400" aria-label="Tìm kiếm">
-      </div>
-      <div id="search-results" class="absolute inset-x-0 top-12 hidden overflow-hidden rounded-2xl bg-white shadow-xl ring-1 ring-black/5"></div>
-    </div>
-    <button id="ward-btn" type="button" class="pointer-events-auto flex h-11 shrink-0 items-center gap-1 rounded-2xl bg-white/95 px-3 text-sm font-medium text-brand-700 shadow-lg ring-1 ring-black/5 backdrop-blur hover:bg-white">
-      <span aria-hidden="true">ℹ️</span><span class="hidden sm:inline">Thông tin phường</span>
-    </button>
-  </header>
+    <!-- Lưới ứng dụng: thêm ứng dụng mới = thêm một thẻ <a> như bên dưới -->
+    <nav aria-label="Các ứng dụng" class="mt-10 flex w-full flex-wrap justify-center gap-5">
+      <a href="map.html" aria-label="Bản đồ số" class="group flex min-h-11 w-32 flex-col items-center gap-3 rounded-3xl p-3 outline-none focus-visible:ring-4 focus-visible:ring-brand-600/40">
+        <span class="flex size-24 items-center justify-center rounded-3xl bg-brand-600 shadow-lg ring-1 ring-black/5 transition group-hover:-translate-y-0.5 group-hover:bg-brand-700 group-active:scale-95">
+          <svg viewBox="0 0 64 64" class="size-14" aria-hidden="true" fill="none">
+            <path d="M6 14l16-6 20 6 16-6v42l-16 6-20-6-16 6V14z" fill="#fff" fill-opacity=".95"/>
+            <path d="M22 8v42M42 14v42" stroke="#1659ad" stroke-opacity=".35" stroke-width="2"/>
+            <path d="M32 20c-5.5 0-10 4.2-10 9.4 0 7 10 18.6 10 18.6s10-11.6 10-18.6C42 24.2 37.500 20 32 20z" fill="#dc2626"/>
+            <circle cx="32" cy="29.500" r="3.800" fill="#fff"/>
+          </svg>
+        </span>
+        <span class="text-center text-sm font-semibold text-slate-800">Bản đồ số</span>
+      </a>
+    </nav>
+  </main>
 
-  <!-- Tools (bottom-left) -->
-  <div class="absolute bottom-[max(1rem,env(safe-area-inset-bottom))] left-2 z-[900] flex flex-col items-start gap-2 md:left-2">
-    <div id="layers-card" class="hidden max-h-[60dvh] w-64 overflow-y-auto rounded-2xl bg-white/95 p-3 shadow-lg ring-1 ring-black/5">
-      <div class="mb-1 text-xs font-semibold uppercase tracking-wide text-slate-500">Lớp bản đồ &amp; chú thích</div>
-      <div id="layer-list"></div>
-    </div>
-    <div class="flex gap-2">
-      <button id="layers-btn" type="button" class="flex size-11 items-center justify-center rounded-full bg-white text-lg shadow-lg ring-1 ring-black/5 hover:bg-brand-50" aria-label="Lớp bản đồ" title="Lớp bản đồ">🗂️</button>
-      <button id="locate-btn" type="button" class="flex size-11 items-center justify-center rounded-full bg-white text-lg shadow-lg ring-1 ring-black/5 hover:bg-brand-50" aria-label="Vị trí của tôi" title="Vị trí của tôi">📍</button>
-    </div>
-  </div>
-
-  <!-- Detail panel (tổ dân phố) -->
-  <section id="panel" class="pointer-events-none absolute z-[1100] flex translate-y-full flex-col overflow-hidden bg-white opacity-0 shadow-2xl transition duration-300 inset-x-0 bottom-0 max-h-[55dvh] rounded-t-3xl md:inset-x-auto md:bottom-3 md:left-3 md:top-[4.25rem] md:max-h-none md:w-[24rem] md:translate-y-0 md:rounded-3xl md:-translate-x-[110%]" aria-live="polite">
-    <div class="flex items-start gap-3 border-b border-slate-100 px-4 py-3">
-      <div class="min-w-0 flex-1"><h2 data-title class="text-lg font-bold leading-tight text-brand-900"></h2><p data-sub class="text-xs text-slate-500"></p></div>
-      <button data-close type="button" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200" aria-label="Đóng">✕</button>
-    </div>
-    <div data-body class="min-h-0 flex-1 space-y-3 overflow-y-auto px-4 py-3 pb-6"></div>
-  </section>
-
-  <!-- Ward panel -->
-  <section id="ward-panel" class="pointer-events-none absolute z-[1100] flex translate-y-full flex-col overflow-hidden bg-white opacity-0 shadow-2xl transition duration-300 inset-x-0 bottom-0 max-h-[70dvh] rounded-t-3xl md:inset-x-auto md:bottom-3 md:left-3 md:top-[4.25rem] md:max-h-none md:w-[24rem] md:translate-y-0 md:rounded-3xl md:-translate-x-[110%]">
-    <div class="flex items-start gap-3 border-b border-slate-100 px-4 py-3">
-      <div class="min-w-0 flex-1"><h2 data-title class="text-lg font-bold leading-tight text-brand-900"></h2><p data-sub class="text-xs text-slate-500"></p></div>
-      <button data-close type="button" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200" aria-label="Đóng">✕</button>
-    </div>
-    <div data-body class="min-h-0 flex-1 space-y-3 overflow-y-auto px-4 py-3 pb-6"></div>
-  </section>
-
-  <!-- Navigation panel (chỉ đường) -->
-  <section id="nav-panel" class="pointer-events-none absolute z-[1100] flex translate-y-full flex-col overflow-hidden bg-white opacity-0 shadow-2xl transition duration-300 inset-x-0 bottom-0 max-h-[55dvh] rounded-t-3xl md:inset-x-auto md:bottom-3 md:left-3 md:top-[4.25rem] md:max-h-none md:w-[24rem] md:translate-y-0 md:rounded-3xl md:-translate-x-[110%]">
-    <div class="flex items-start gap-3 border-b border-slate-100 px-4 py-3">
-      <div class="min-w-0 flex-1"><h2 data-title class="text-lg font-bold leading-tight text-brand-900"></h2><p data-sub class="text-xs text-slate-500"></p></div>
-      <button data-close type="button" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200" aria-label="Đóng">✕</button>
-    </div>
-    <div data-body class="min-h-0 flex-1 space-y-3 overflow-y-auto px-4 py-3 pb-6"></div>
-  </section>
-
-  <div id="offline-badge" class="pointer-events-none absolute left-1/2 top-[3.6rem] z-[1150] hidden -translate-x-1/2 rounded-full bg-slate-800/90 px-3 py-1 text-xs font-medium text-white shadow md:top-[4.25rem]" role="status">📴 Đang ngoại tuyến – vẫn dùng được bản đồ và chỉ đường</div>
-
-  <div id="loading" class="absolute inset-0 z-[2000] flex items-center justify-center bg-slate-100 text-slate-500">Đang tải bản đồ…</div>
-  <div id="status" class="absolute inset-x-4 top-20 z-[2000] hidden rounded-xl bg-red-50 p-3 text-sm text-red-700 ring-1 ring-red-200"></div>
-
-  <script src="vendor/leaflet/leaflet.js"></script>
-  <script type="module" src="js/main.js"></script>
+  <script>
+    // Link cũ dạng /#/to/5 (bản đồ trước đây ở trang chủ) -> chuyển sang map.html
+    if (location.hash.startsWith("#/to/")) location.replace("map.html" + location.hash);
+    // Đăng ký service worker ngay từ cổng vào để bản đồ dùng được khi ngoại tuyến
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  </script>
 </body>
 </html>

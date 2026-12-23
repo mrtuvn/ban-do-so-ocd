@@ -12,9 +12,9 @@ export const toDanPho = {
 
   // Chỉ số nổi bật. `get` trả null/undefined => ẩn.
   stats: [
-    { label: "Số hộ", get: (p) => p.extra.ho_dan || p.meta?.so_ho, fmt: fmtInt },
+    { label: "Số hộ", get: (p) => p.extra.ho_dan || p.meta?.so_ho, fmt: fmtInt, hidden: true },     // hidden: true => thẻ có class `hidden` (bỏ dòng này để hiện lại)
     { label: "Nhân khẩu", get: (p) => p.extra.nhan_khau || null, fmt: fmtInt },   // 0 = chưa có số liệu
-    { label: "Diện tích", get: (p) => p.meta?.dien_tich_m2, fmt: fmtArea },
+    { label: "Diện tích", get: (p) => p.meta?.dien_tich_m2, fmt: fmtArea, hidden: true },
   ],
   // Người phụ trách (liên hệ gọi nhanh).
   contacts: [
@@ -25,7 +25,7 @@ export const toDanPho = {
   // Trường văn bản đơn.
   texts: [
     { label: "Địa điểm sinh hoạt", get: (p) => (p.extra.dia_diem_sinh_hoat && p.extra.dia_diem_sinh_hoat !== "-") ? p.extra.dia_diem_sinh_hoat : null },
-    { label: "Giới thiệu", get: (p, ctx) => p.extra.gioi_thieu || ctx.common.gioi_thieu, collapse: true },
+    { label: "Giới thiệu", get: (p, ctx) => p.extra.gioi_thieu || ctx.common.gioi_thieu, collapse: true, hidden: true },   // hidden: true => không hiển thị (dữ liệu vẫn giữ)
     { label: "Ghi chú", get: (p) => p.extra.ghi_chu },
   ],
   // sections tuỳ ý trong tdp-extra: [{title, body}]
@@ -34,8 +34,8 @@ export const toDanPho = {
   renderBody(p, ctx) {
     const out = [];
     const stats = this.stats.map((s) => ({ s, v: s.get(p) })).filter((x) => x.v != null && x.v !== "");
-    if (stats.length) out.push(h("div", { class: "grid grid-cols-3 gap-2" }, stats.map(({ s, v }) =>
-      h("div", { class: "rounded-xl bg-brand-50 px-2 py-2 text-center" },
+    if (stats.some(({ s }) => !s.hidden)) out.push(h("div", { class: "grid grid-cols-3 gap-2" }, stats.map(({ s, v }) =>
+      h("div", { class: `rounded-xl bg-brand-50 px-2 py-2 text-center${s.hidden ? " hidden" : ""}` },
         h("div", { class: "text-base font-bold text-brand-900" }, s.fmt ? s.fmt(v) : v),
         h("div", { class: "text-[11px] text-slate-500" }, s.label)))));
     const people = this.contacts.map((c) => ({ c, v: p.extra[c.key] })).filter((x) => x.v?.ten);
@@ -46,6 +46,7 @@ export const toDanPho = {
           h("div", { class: "truncate font-semibold text-slate-800" }, v.ten)),
         v.dt ? h("a", { href: phoneHref(v.dt), class: "shrink-0 rounded-full bg-brand-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-brand-700", "aria-label": `Gọi ${v.ten}` }, v.dt) : null))));
     for (const t of this.texts) {
+      if (t.hidden) continue;
       const v = t.get(p, ctx); if (!v) continue;
       out.push(t.collapse
         ? h("details", { class: "rounded-xl border border-slate-200 px-3 py-2" },

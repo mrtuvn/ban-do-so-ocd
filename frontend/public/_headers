@@ -1,6 +1,7 @@
 /*
   Permissions-Policy: geolocation=(self), camera=(), microphone=()
-  Referrer-Policy: no-referrer
+  # Không dùng no-referrer: máy chủ ô bản đồ OSM bắt buộc phải nhận Referer (chính sách tile), nếu không sẽ chặn "Access blocked".
+  Referrer-Policy: strict-origin-when-cross-origin
   X-Content-Type-Options: nosniff
 
 /sw.js

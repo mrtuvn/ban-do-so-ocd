@@ -52,9 +52,12 @@ tools/                 script Python xử lý CAD (đa số là script thăm dò
 
 8. (2026-12-23) **Portal + ẩn dữ liệu tổ**: `index.html` giờ là portal (h1 "Ứng dụng Ô Chợ Dừa Số", biểu tượng "Bản đồ số" → `map.html`; thêm ứng dụng = thêm thẻ `<a>` trong lưới). Bản đồ chuyển nguyên sang `map.html`; link cũ `/#/to/N` tự chuyển sang `map.html#/to/N`. Panel chi tiết tổ: Số hộ, Diện tích và Giới thiệu đang ẩn bằng `hidden: true` trong `js/layers/to-dan-pho.js` (bỏ cờ để hiện lại; dữ liệu giữ nguyên). Tailwind quét cả `map.html`. Nút 🏠 (`#home-btn`, góc trên trái `map.html`) quay về portal. SW v14.
 
+9. (2026-12-23) **Sửa 2 lỗi sau deploy Cloudflare**: (a) ảnh nền hiện "Access blocked – tile usage policy": do `_headers` có `Referrer-Policy: no-referrer` → OSM không nhận Referer. ĐÃ ĐỔI thành `strict-origin-when-cross-origin`; KHÔNG được đặt lại no-referrer. Lưu ý OSM trả ảnh chặn với HTTP 200 nên SW từng cache nhầm → đổi cache ô thành `tiles-v2`. (b) `/map.html` lỗi, `/map` chạy: Cloudflare Pages tự 308 `/map.html` → `/map`, SW cache phản hồi đã chuyển hướng rồi trả cho điều hướng → trình duyệt từ chối. SW v15 có `clean()` bỏ cờ `redirected` khi lưu/trả. `scripts/serve.mjs` giờ giả lập pretty URLs của Cloudflare (`/x.html` → 308 `/x`) để test cục bộ.
+
 ## Nguyên tắc riêng tư về vị trí (người dùng chốt 2026-12-23 – KHÔNG được vi phạm khi sửa code)
 - Chỉ dùng vị trí để dẫn đường/hiển thị bạn trên bản đồ. Không lưu (không localStorage/IndexedDB/cookie), không gửi đi đâu (không fetch/beacon kèm toạ độ; link Google Maps chỉ chứa điểm đến), không phân tích/theo dõi.
 - Không tự lấy vị trí: chỉ gọi geolocation sau khi người dùng bấm 📍/"Chỉ đường" VÀ đồng ý (qua `ensureLocationPermission`). Không dùng `map.locate()` hay gọi `navigator.geolocation` trực tiếp ngoài `ui/location.js`.
+- Mọi header bảo mật mới phải kiểm tra với ô OSM (cần Referer) trước khi deploy.
 - Chỉ khi đang mở ứng dụng: theo dõi liên tục dừng ngay khi ẩn tab/khoá màn hình/pagehide và KHÔNG tự bật lại; kết thúc chỉ đường thì xoá dấu vị trí. Có chỉ báo "đang dùng vị trí" khi theo dõi. `_headers`: `Permissions-Policy: geolocation=(self)`.
 
 ## Quyết định mới (2026-12-23)

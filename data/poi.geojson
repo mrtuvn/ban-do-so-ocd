@@ -22,6 +22,24 @@
   },
   {
    "type": "Feature",
+   "properties": {
+    "id": "community/tdp-16",
+    "kind": "community",
+    "name": "Nhà sinh hoạt cộng đồng Tổ dân phố 16",
+    "to_dan_pho": 16,
+    "address": "Tầng 2 Chung cư 170 La Thành",
+    "approx": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.021136,
+     105.827981
+    ]
+   }
+  },
+  {
+   "type": "Feature",
    "geometry": {
     "type": "Point",
     "coordinates": [
@@ -151,6 +169,21 @@
     "kind": "health",
     "name": "Trạm Y tế Phường",
     "to_dan_pho": 12
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.026542,
+     105.831137
+    ]
+   },
+   "properties": {
+    "kind": "office",
+    "name": "Trung tâm học tập cộng đồng về phòng cháy chữa cháy",
+    "to_dan_pho": 6
    }
   },
   {

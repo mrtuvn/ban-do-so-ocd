@@ -1,5 +1,5 @@
 // Service worker: app shell precache + data network-first + OSM tile cache (bounded).
-const VERSION = "v18";
+const VERSION = "v20";
 const SHELL = `shell-${VERSION}`, DATA = `data-${VERSION}`, TILES = "tiles-v2";
 const MAX_TILES = 2500;
 const SHELL_FILES = [
